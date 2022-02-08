@@ -31,4 +31,6 @@ WCHTTPServer - сервер на базе fpweb, структура которо
 
 [Создание REST-сервера](https://github.com/iLya2IK/wchttpserver/wiki/make-rest)
 
-[Примеры](https://github.com/iLya2IK/wchttpserver/tree/main/examples)
+[Обширная демонстрация возможностей RPC-сервера](https://github.com/iLya2IK/wchttpserver/tree/main/demo)
+
+[Другие примеры](https://github.com/iLya2IK/wchttpserver/tree/main/examples)
