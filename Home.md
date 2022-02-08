@@ -15,14 +15,20 @@ WCHTTPServer - сервер на базе fpweb, структура которо
 
 # Компоненты и структура сервера
 
-## WCApplication
+[Диаграмма пакетов](https://github.com/iLya2IK/wchttpserver/wiki/packets-dia)
 
-## Задачи (Jobs)
+[Классовая диаграмма модуля wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-dia)
 
-## Helpers
+[Задачи (Jobs)](https://github.com/iLya2IK/wchttpserver/wiki/jobs)
+
+[Конфигурация сервера. Модуль wcConfig. Файл server.cfg](https://github.com/iLya2IK/wchttpserver/wiki/config)
+
+[События сервера. Обработчики. Helpers](https://github.com/iLya2IK/wchttpserver/wiki/helpers)
 
 # Как сделать собственный сервер?
 
-## Создание RPC-сервера
+[Создание RPC-сервера](https://github.com/iLya2IK/wchttpserver/wiki/make-rpc)
 
-## Создание REST-сервера
+[Создание REST-сервера](https://github.com/iLya2IK/wchttpserver/wiki/make-rest)
+
+[Примеры](https://github.com/iLya2IK/wchttpserver/examples)
