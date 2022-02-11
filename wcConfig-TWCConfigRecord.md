@@ -12,7 +12,7 @@ This class is part of [wcConfig](https://github.com/iLya2IK/wchttpserver/wiki/wc
 * [**ByName**](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfigRecord-ByName): [wcConfig::TWCConfigRecord](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfigRecord)
 
 ## Methods
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfigRecord-Destroy)
+* **Destroy**
 * [**AddChild**](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfigRecord-AddChild)(AChild: TWCConfigRecord)
 * [**AddSection**](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfigRecord-AddSection)(aName: string): [wcConfig::TWCConfigRecord](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfigRecord)
 * [**SetNewValue**](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfigRecord-SetNewValue)(ANewValue: Variant): Boolean

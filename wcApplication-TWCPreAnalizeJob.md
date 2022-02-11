@@ -4,9 +4,9 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-[TLinearJob](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TLinearJob)
+This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Successors
-* [TWCPreAnalizeNoSessionNoClientJob](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCPreAnalizeNoSessionNoClientJob)
+* [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication)
 
 ## Attributes
 * [**Connection**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCPreAnalizeJob-Connection): [wcApplication::TWCAppConnection](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCAppConnection)
@@ -15,7 +15,7 @@ This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wi
 
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCPreAnalizeJob-Create)(aConn: TWCAppConnection)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCPreAnalizeJob-Destroy)
+* **Destroy**
 * [**GenerateClientJob**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCPreAnalizeJob-GenerateClientJob): [wcApplication::TWCMainClientJob](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCMainClientJob)
 
 ## Related links

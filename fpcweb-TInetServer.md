@@ -3,7 +3,7 @@
 
 This class is part of [fpcweb](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb) unit.
 ## Successors
-* [TAbsInetServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsInetServer)
+* [fpcweb](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb)
 
 ## Related links
 * [AbstractHTTPServer::TAbsInetServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsInetServer)

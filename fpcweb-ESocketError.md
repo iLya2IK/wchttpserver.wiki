@@ -4,12 +4,12 @@
 This class is part of [fpcweb](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb) unit.
 ## Ancestor
 
-[Exception](https://github.com/iLya2IK/wchttpserver/wiki/Classes-Exception)
+This class is part of [fpcweb](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb) unit.
 ## Successors
-* [EPipeException](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-EPipeException)
-* [EServerStopped](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-EServerStopped)
+* [fpcweb](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb)
+* [fpcweb](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb)
 
 ## Related links
-* [Classes::Exception](https://github.com/iLya2IK/wchttpserver/wiki/Classes-Exception)
+* Classes::Exception
 * [CustAbsHTTPApp::EServerStopped](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-EServerStopped)
 * [wcApplication::EPipeException](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-EPipeException)

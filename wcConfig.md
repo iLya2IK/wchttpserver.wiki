@@ -4,13 +4,13 @@
 ## Overview
 
 ## Classes
-* [TWCConfigRecords](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfigRecords)
-* [TWCConfigRecord](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfigRecord)
-* [TWCConfig](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfig)
+* # wcConfig
+* # wcConfig
+* # wcConfig
 
 ## Functions
 
 ## Dependences
-* [Classes](https://github.com/iLya2IK/wchttpserver/wiki/Classes)
+* Classes
 * [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils)
 

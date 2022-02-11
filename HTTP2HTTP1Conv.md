@@ -4,10 +4,10 @@
 ## Overview
 
 ## Classes
-* [THeadersTree](https://github.com/iLya2IK/wchttpserver/wiki/HTTP2HTTP1Conv-THeadersTree)
+* # HTTP2HTTP1Conv
 
 ## Functions
 
 ## Dependences
-* [Classes](https://github.com/iLya2IK/wchttpserver/wiki/Classes)
+* Classes
 

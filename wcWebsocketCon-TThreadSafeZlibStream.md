@@ -4,10 +4,10 @@
 This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon) unit.
 ## Ancestor
 
-[TNetCustomLockedObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetCustomLockedObject)
+This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon) unit.
 ## Successors
-* [TThreadSafeInflate](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TThreadSafeInflate)
-* [TThreadSafeDeflate](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TThreadSafeDeflate)
+* [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon)
+* [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon)
 
 ## Attributes
 * [**Buffer**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TThreadSafeZlibStream-Buffer): PByte
@@ -19,7 +19,7 @@ This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/w
 * [**Init**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TThreadSafeZlibStream-Init)(windowsize: SmallInt): Integer
 * [**Next**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TThreadSafeZlibStream-Next)(aBuffer: Pointer, Sz: PtrInt, NewCount: PtrInt): Integer
 * [**Finish**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TThreadSafeZlibStream-Finish)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TThreadSafeZlibStream-Destroy)
+* **Destroy**
 
 ## Related links
 * [commonutils::TNetCustomLockedObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetCustomLockedObject)

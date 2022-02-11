@@ -4,7 +4,7 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-[TWCConnectionRequest](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCConnectionRequest)
+This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Attributes
 * [**WCConn**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCRequest-WCConn): [wcApplication::TWCAppConnection](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCAppConnection)
 * [**Socket**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCRequest-Socket): [fpcweb::TSocketStream](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-TSocketStream)
@@ -13,7 +13,7 @@ This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wi
 * [**CollectHeaders**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCRequest-CollectHeaders)(Headers: TStringList)
 
 ## Related links
-* [Classes::TStringList](https://github.com/iLya2IK/wchttpserver/wiki/Classes-TStringList)
+* Classes::TStringList
 * [fpcweb::TSocketStream](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-TSocketStream)
 * [wcApplication::TWCAppConnection](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCAppConnection)
 * [wcNetworking::TWCConnectionRequest](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCConnectionRequest)

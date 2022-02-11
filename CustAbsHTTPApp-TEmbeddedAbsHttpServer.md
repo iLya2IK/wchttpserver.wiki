@@ -4,9 +4,9 @@
 This class is part of [CustAbsHTTPApp](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp) unit.
 ## Ancestor
 
-[TAbsCustomHttpServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsCustomHttpServer)
+This class is part of [CustAbsHTTPApp](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp) unit.
 ## Successors
-* [TWCHttpServer](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServer)
+* [CustAbsHTTPApp](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp)
 
 ## Related links
 * [AbstractHTTPServer::TAbsCustomHttpServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsCustomHttpServer)

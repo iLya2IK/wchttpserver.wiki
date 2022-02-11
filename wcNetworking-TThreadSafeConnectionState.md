@@ -4,7 +4,7 @@
 This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
 ## Ancestor
 
-[TThreadSafeObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadSafeObject)
+This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
 ## Attributes
 * [**Value**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TThreadSafeConnectionState-Value): TWCConnectionState
 

@@ -4,9 +4,9 @@
 This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
 ## Ancestor
 
-[TAbsHTTPConnection](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPConnection)
+This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
 ## Successors
-* [TWCAppConnection](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCAppConnection)
+* [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
 
 ## Attributes
 * [**SocketReference**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCConnection-SocketReference): [wcNetworking::TWCSocketReference](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCSocketReference)
@@ -16,7 +16,7 @@ This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wik
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCConnection-Create)(AServer: TAbsCustomHttpServer, ASocket: TSocketStream)
 * [**CreateRefered**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCConnection-CreateRefered)(AServer: TAbsCustomHttpServer, ASocketRef: TWCSocketReference)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCConnection-Destroy)
+* **Destroy**
 * [**IncSocketReference**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCConnection-IncSocketReference)
 * [**DecSocketReference**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCConnection-DecSocketReference)
 

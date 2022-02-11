@@ -4,7 +4,7 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-[TWCConnection](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCConnection)
+This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Attributes
 * [**Response**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCAppConnection-Response): [wcApplication::TWCResponse](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCResponse)
 * [**Request**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCAppConnection-Request): [wcApplication::TWCRequest](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCRequest)
@@ -14,7 +14,7 @@ This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wi
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCAppConnection-Create)(AServer: TAbsCustomHttpServer, ASocket: TSocketStream)
 * [**CreateRefered**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCAppConnection-CreateRefered)(AServer: TAbsCustomHttpServer, ASocketRef: TWCSocketReference)
 * [**ConsumeSocketData**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCAppConnection-ConsumeSocketData): TWCConsumeResult
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCAppConnection-Destroy)
+* **Destroy**
 
 ## Related links
 * [AbstractHTTPServer::TAbsCustomHttpServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsCustomHttpServer)

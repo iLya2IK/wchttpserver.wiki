@@ -3,8 +3,8 @@
 
 This class is part of [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils) unit.
 ## Successors
-* [TWCPreAnalizeJob](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCPreAnalizeJob)
-* [TWCHttpRefSendDataJob](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpRefSendDataJob)
+* [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils)
+* [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils)
 
 ## Related links
 * [wcApplication::TWCHttpRefSendDataJob](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpRefSendDataJob)

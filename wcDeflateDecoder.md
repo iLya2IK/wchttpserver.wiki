@@ -4,11 +4,11 @@
 ## Overview
 
 ## Classes
-* [TWCDeflateClientDecoder](https://github.com/iLya2IK/wchttpserver/wiki/wcDeflateDecoder-TWCDeflateClientDecoder)
+* # wcDeflateDecoder
 
 ## Functions
 
 ## Dependences
-* [Classes](https://github.com/iLya2IK/wchttpserver/wiki/Classes)
+* Classes
 * [wcDecoders](https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders)
 

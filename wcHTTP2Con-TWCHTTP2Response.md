@@ -4,13 +4,13 @@
 This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
 ## Ancestor
 
-[TWCHTTP2Block](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Block)
+This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
 ## Attributes
 * [**ResponsePushed**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Response-ResponsePushed): Boolean
 
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Response-Create)(aConnection: TWCHTTP2Connection, aStream: TWCHTTP2Stream)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Response-Destroy)
+* **Destroy**
 * [**CopyFromHTTP1Response**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Response-CopyFromHTTP1Response)(R: TAbsHTTPConnectionResponse)
 * [**Close**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Response-Close)
 * [**PushResponse**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Response-PushResponse)

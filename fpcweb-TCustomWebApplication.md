@@ -3,7 +3,7 @@
 
 This class is part of [fpcweb](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb) unit.
 ## Successors
-* [TCustomAbsHTTPApplication](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-TCustomAbsHTTPApplication)
+* [fpcweb](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb)
 
 ## Related links
 * [CustAbsHTTPApp::TCustomAbsHTTPApplication](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-TCustomAbsHTTPApplication)

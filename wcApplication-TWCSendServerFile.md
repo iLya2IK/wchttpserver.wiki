@@ -4,7 +4,7 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-[TWCMainClientJob](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCMainClientJob)
+This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Methods
 * [**Execute**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCSendServerFile-Execute)
 

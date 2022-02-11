@@ -15,7 +15,7 @@ This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/w
 ## Methods
 * [**LoadFromStream**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWSFrameHeader-LoadFromStream)(Str: TStream)
 * [**SaveToStream**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWSFrameHeader-SaveToStream)(Str: TStream)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWSFrameHeader-Destroy)
+* **Destroy**
 
 ## Related links
-* [Classes::TStream](https://github.com/iLya2IK/wchttpserver/wiki/Classes-TStream)
+* Classes::TStream

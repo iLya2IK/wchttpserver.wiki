@@ -4,7 +4,7 @@
 This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
 ## Ancestor
 
-[TWCRefConnection](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection)
+This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
 ## Attributes
 * [**HTTP2Settings**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Connection-HTTP2Settings): [wcHTTP2Con::TWCHTTP2Settings](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Settings)
 * [**Streams**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Connection-Streams): [wcHTTP2Con::TWCHTTP2Streams](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Streams)
@@ -14,7 +14,7 @@ This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Connection-Create)(aOwner: TWCRefConnections, aSocket: TWCSocketReference, aOpenningMode: THTTP2OpenMode, aSocketConsume: TRefSocketConsume, aSendData: TRefSendData)
 * [**ConsumeNextFrame**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Connection-ConsumeNextFrame)(Mem: TBufferedStream)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Connection-Destroy)
+* **Destroy**
 * [**PushFrameFront**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Connection-PushFrameFront)(aFrameType: Byte, aStream: TWCHTTP2Stream, aFrameFlags: Byte, aData: Pointer, aDataSize: Cardinal, aOwnPayload: Boolean)
 * [**PopRequestedStream**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Connection-PopRequestedStream): [wcHTTP2Con::TWCHTTP2Stream](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Stream)
 * [**TryToIdleStep**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Connection-TryToIdleStep)(TS: QWord): Boolean

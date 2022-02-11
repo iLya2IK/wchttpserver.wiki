@@ -4,13 +4,13 @@
 This class is part of [wcDecoders](https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders) unit.
 ## Ancestor
 
-[TNetCustomLockedObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetCustomLockedObject)
+This class is part of [wcDecoders](https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders) unit.
 ## Attributes
 * [**Decoder**](https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders-TThreadSafeDecoders-Decoder): TWCClientDecoderClass
 
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders-TThreadSafeDecoders-Create)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders-TThreadSafeDecoders-Destroy)
+* **Destroy**
 * [**Clear**](https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders-TThreadSafeDecoders-Clear)
 * [**AddNew**](https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders-TThreadSafeDecoders-AddNew)(aData: TWCClientDecoderClass)
 * [**Remove**](https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders-TThreadSafeDecoders-Remove)(aData: TWCClientDecoderClass)

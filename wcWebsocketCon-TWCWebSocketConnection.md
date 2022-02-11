@@ -4,7 +4,7 @@
 This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon) unit.
 ## Ancestor
 
-[TWCRefConnection](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection)
+This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon) unit.
 ## Attributes
 * [**InflateStream**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWebSocketConnection-InflateStream): [wcWebsocketCon::TThreadSafeInflate](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TThreadSafeInflate)
 * [**DeflateStream**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWebSocketConnection-DeflateStream): [wcWebsocketCon::TThreadSafeDeflate](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TThreadSafeDeflate)
@@ -13,7 +13,7 @@ This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/w
 
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWebSocketConnection-Create)(aOwner: TWCRefConnections, aOpenMode: TWebSocketUpgradeOptions, aSocket: TWCSocketReference, aSocketConsume: TRefSocketConsume, aSendData: TRefSendData)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWebSocketConnection-Destroy)
+* **Destroy**
 * [**ConsumeNextFrame**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWebSocketConnection-ConsumeNextFrame)(Mem: TBufferedStream)
 * [**Close**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWebSocketConnection-Close)(aError: Word, aReason: UTF8String)
 * [**PopReadyChunck**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWebSocketConnection-PopReadyChunck): [wcWebsocketCon::TWCWSIncomingChunck](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWSIncomingChunck)

@@ -4,9 +4,9 @@
 This class is part of [CustAbsHTTPApp](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp) unit.
 ## Ancestor
 
-[TWebHandler](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-TWebHandler)
+This class is part of [CustAbsHTTPApp](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp) unit.
 ## Successors
-* [TWCHttpServerHandler](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServerHandler)
+* [CustAbsHTTPApp](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp)
 
 ## Attributes
 * [**Address**](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-TAbsHTTPServerHandler-Address): string
@@ -25,9 +25,9 @@ This class is part of [CustAbsHTTPApp](https://github.com/iLya2IK/wchttpserver/w
 * [**Run**](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-TAbsHTTPServerHandler-Run)
 * [**Terminate**](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-TAbsHTTPServerHandler-Terminate)
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-TAbsHTTPServerHandler-Create)(AOwner: TComponent)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-TAbsHTTPServerHandler-Destroy)
+* **Destroy**
 
 ## Related links
-* [Classes::TComponent](https://github.com/iLya2IK/wchttpserver/wiki/Classes-TComponent)
+* Classes::TComponent
 * [fpcweb::TWebHandler](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-TWebHandler)
 * [wcApplication::TWCHttpServerHandler](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServerHandler)

@@ -4,7 +4,7 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-[TNetCustomLockedObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetCustomLockedObject)
+This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Attributes
 * [**Hash**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebThreadSafeCacheStates-Hash): Cardinal
 * [**Value**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebThreadSafeCacheStates-Value): string

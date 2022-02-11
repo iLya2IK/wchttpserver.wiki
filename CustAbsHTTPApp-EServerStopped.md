@@ -4,6 +4,6 @@
 This class is part of [CustAbsHTTPApp](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp) unit.
 ## Ancestor
 
-[ESocketError](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-ESocketError)
+This class is part of [CustAbsHTTPApp](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp) unit.
 ## Related links
 * [fpcweb::ESocketError](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-ESocketError)

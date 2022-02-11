@@ -9,7 +9,7 @@ This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wi
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPTemplate-Create)(obj: TJSONObject)
 * [**Rebuild**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPTemplate-Rebuild)(obj: TJSONObject)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPTemplate-Destroy)
+* **Destroy**
 * [**Check**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPTemplate-Check)(aMime: string, aURI: string): Boolean
 * [**GetCompress**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPTemplate-GetCompress)(lV: Boolean): Boolean
 * [**GetCache**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPTemplate-GetCache)(lV: string)

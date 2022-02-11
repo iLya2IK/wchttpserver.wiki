@@ -4,7 +4,7 @@
 This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
 ## Ancestor
 
-[TWCRequestRefWrapper](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRequestRefWrapper)
+This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
 ## Attributes
 * [**ID**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Stream-ID): Cardinal
 * [**StreamState**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Stream-StreamState): THTTP2StreamState
@@ -18,15 +18,15 @@ This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/
 
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Stream-Create)(aConnection: TWCHTTP2Connection, aStreamID: Cardinal)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Stream-Destroy)
+* **Destroy**
 * [**Release**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Stream-Release)
-* [**GetReqContentStream**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Stream-GetReqContentStream): [Classes::TStream](https://github.com/iLya2IK/wchttpserver/wiki/Classes-TStream)
+* [**GetReqContentStream**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Stream-GetReqContentStream): Classes::TStream
 * [**IsReqContentStreamOwn**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Stream-IsReqContentStreamOwn): Boolean
 * [**CopyToHTTP1Request**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Stream-CopyToHTTP1Request)(AReq: TWCConnectionRequest)
 * [**RequestReady**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Stream-RequestReady): Boolean
 
 ## Related links
-* [Classes::TStream](https://github.com/iLya2IK/wchttpserver/wiki/Classes-TStream)
+* Classes::TStream
 * [wcHTTP2Con::TThreadSafeHTTP2WindowSize](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TThreadSafeHTTP2WindowSize)
 * [wcHTTP2Con::TWCHTTP2Connection](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Connection)
 * [wcHTTP2Con::TWCHTTP2Request](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Request)

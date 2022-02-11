@@ -4,13 +4,13 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-[TNetCustomLockedObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetCustomLockedObject)
+This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Attributes
 * [**CacheSizeLimit**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebClientsContainer-CacheSizeLimit): QWord
 
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebClientsContainer-Create)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebClientsContainer-Destroy)
+* **Destroy**
 * [**ClearCache**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebClientsContainer-ClearCache)
 * [**DoMaintainingStep**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebClientsContainer-DoMaintainingStep)
 * [**GetWebCachedItem**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebClientsContainer-GetWebCachedItem)(aURI: string): [wcApplication::TWebCachedItem](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebCachedItem)

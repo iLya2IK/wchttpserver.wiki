@@ -4,10 +4,10 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-[TLinearJob](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TLinearJob)
+This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpRefSendDataJob-Create)(aConnection: TWCRefConnection)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpRefSendDataJob-Destroy)
+* **Destroy**
 * [**Execute**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpRefSendDataJob-Execute)
 
 ## Related links

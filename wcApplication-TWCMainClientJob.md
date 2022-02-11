@@ -4,10 +4,10 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-[TSortedJob](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TSortedJob)
+This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Successors
-* [TWCMainClientWrapperJob](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCMainClientWrapperJob)
-* [TWCSendServerFile](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCSendServerFile)
+* [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication)
+* [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication)
 
 ## Attributes
 * [**Connection**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCMainClientJob-Connection): [wcApplication::TWCAppConnection](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCAppConnection)
@@ -20,7 +20,7 @@ This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wi
 
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCMainClientJob-Create)(aConn: TWCAppConnection)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCMainClientJob-Destroy)
+* **Destroy**
 * [**Execute**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCMainClientJob-Execute)
 * [**ReleaseConnection**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCMainClientJob-ReleaseConnection)
 

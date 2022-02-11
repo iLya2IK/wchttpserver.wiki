@@ -4,7 +4,7 @@
 This class is part of [AbstractHTTPServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer) unit.
 ## Ancestor
 
-[TAbsCustomHttpServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsCustomHttpServer)
+This class is part of [AbstractHTTPServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer) unit.
 ## Attributes
 * [**Active**](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPServer-Active): undef
 * [**Port**](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPServer-Port): undef

@@ -4,9 +4,9 @@
 This class is part of [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils) unit.
 ## Ancestor
 
-[TThreadSafeObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadSafeObject)
+This class is part of [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils) unit.
 ## Successors
-* [TThreadSafeHTTP2WindowSize](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TThreadSafeHTTP2WindowSize)
+* [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils)
 
 ## Related links
 * [commonutils::TThreadSafeObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadSafeObject)

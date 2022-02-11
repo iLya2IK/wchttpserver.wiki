@@ -4,7 +4,7 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-[TCustomAbsHTTPApplication](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-TCustomAbsHTTPApplication)
+This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Attributes
 * [**WCServer**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-WCServer): [wcApplication::TWCHttpServer](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServer)
 * [**AppHelpers**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-AppHelpers): [wcApplication::TWCHTTPAppHelpers](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPAppHelpers)
@@ -38,7 +38,7 @@ This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wi
 
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-Create)(AOwner: TComponent)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-Destroy)
+* **Destroy**
 * [**SendError**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-SendError)(AResponse: TAbsHTTPConnectionResponse, errno: Integer)
 * [**AddHelper**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-AddHelper)(Hlp: TWCHTTPAppHelper)
 * [**CoolDownIP**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-CoolDownIP)(vIP: string, forMinutes: Integer)
@@ -52,7 +52,7 @@ This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wi
 
 ## Related links
 * [AbstractHTTPServer::TAbsHTTPConnectionResponse](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPConnectionResponse)
-* [Classes::TComponent](https://github.com/iLya2IK/wchttpserver/wiki/Classes-TComponent)
+* Classes::TComponent
 * [commonutils::TRefMemoryStream](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TRefMemoryStream)
 * [CustAbsHTTPApp::TCustomAbsHTTPApplication](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-TCustomAbsHTTPApplication)
 * [fpcweb::TWebHandler](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-TWebHandler)

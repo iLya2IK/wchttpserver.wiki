@@ -6,5 +6,5 @@
 ## Functions
 
 ## Dependences
-* [Classes](https://github.com/iLya2IK/wchttpserver/wiki/Classes)
+* Classes
 

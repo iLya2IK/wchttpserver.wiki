@@ -6,7 +6,11 @@
 ## Functions
 
 ## Dependences
-* [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
+* [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication)
+* [wcConfig](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig)
+* [wcDecoders](https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders)
+* [wcDeflateDecoder](https://github.com/iLya2IK/wchttpserver/wiki/wcDeflateDecoder)
+* [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con)
 * [wcutils](https://github.com/iLya2IK/wchttpserver/wiki/wcutils)
-* [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon)
+* [HTTP2HTTP1Conv](https://github.com/iLya2IK/wchttpserver/wiki/HTTP2HTTP1Conv)
 

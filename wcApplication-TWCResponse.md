@@ -4,7 +4,7 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-[TAbsHTTPConnectionResponse](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPConnectionResponse)
+This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Attributes
 * [**WCConn**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCResponse-WCConn): [wcApplication::TWCAppConnection](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCAppConnection)
 * [**RefStream**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCResponse-RefStream): [commonutils::TReferencedStream](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TReferencedStream)
@@ -14,7 +14,7 @@ This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wi
 * [**EncodeContent**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCResponse-EncodeContent)(aEncoder: AnsiString, Str: TStream, StrSize: Int64, OwnStream: Boolean, ignoreLimits: Boolean): Boolean
 * [**EncodeString**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCResponse-EncodeString)(aEncoder: AnsiString, Str: string, ignoreLimits: Boolean): Boolean
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCResponse-Create)(ARequest: TWCRequest)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCResponse-Destroy)
+* **Destroy**
 * [**SendUTf8String**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCResponse-SendUTf8String)(S: string)
 * [**CloseStream**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCResponse-CloseStream)
 * [**ReleaseRefStream**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCResponse-ReleaseRefStream)
@@ -23,7 +23,7 @@ This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wi
 
 ## Related links
 * [AbstractHTTPServer::TAbsHTTPConnectionResponse](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPConnectionResponse)
-* [Classes::TStream](https://github.com/iLya2IK/wchttpserver/wiki/Classes-TStream)
+* Classes::TStream
 * [commonutils::TReferencedStream](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TReferencedStream)
 * [wcApplication::TWCAppConnection](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCAppConnection)
 * [wcApplication::TWCRequest](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCRequest)

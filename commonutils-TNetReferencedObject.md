@@ -3,12 +3,12 @@
 
 This class is part of [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils) unit.
 ## Successors
-* [TReferencedStream](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TReferencedStream)
-* [TWCRequestRefWrapper](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRequestRefWrapper)
-* [TWCSocketReference](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCSocketReference)
-* [TWCRefConnection](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection)
-* [TThreadSafeHPackEncoder](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TThreadSafeHPackEncoder)
-* [TThreadSafeHPackDecoder](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TThreadSafeHPackDecoder)
+* [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils)
+* [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils)
+* [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils)
+* [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils)
+* [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils)
+* [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils)
 
 ## Related links
 * [commonutils::TReferencedStream](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TReferencedStream)

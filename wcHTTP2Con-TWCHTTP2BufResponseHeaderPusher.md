@@ -4,7 +4,7 @@
 This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
 ## Ancestor
 
-[TWCHTTP2ResponseHeaderPusher](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2ResponseHeaderPusher)
+This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
 ## Attributes
 * [**Buffer**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2BufResponseHeaderPusher-Buffer): Pointer
 * [**Size**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2BufResponseHeaderPusher-Size): Cardinal

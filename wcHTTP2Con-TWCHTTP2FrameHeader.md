@@ -14,4 +14,4 @@ This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/
 * [**SaveToStream**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2FrameHeader-SaveToStream)(Str: TStream)
 
 ## Related links
-* [Classes::TStream](https://github.com/iLya2IK/wchttpserver/wiki/Classes-TStream)
+* Classes::TStream

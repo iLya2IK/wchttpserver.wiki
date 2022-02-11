@@ -4,7 +4,7 @@
 This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon) unit.
 ## Ancestor
 
-[TNetCustomLockedObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetCustomLockedObject)
+This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon) unit.
 ## Attributes
 * [**Key**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWebSocketUpgradeOptions-Key): AnsiString
 * [**Accept**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWebSocketUpgradeOptions-Accept): AnsiString
@@ -24,7 +24,7 @@ This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/w
 
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWebSocketUpgradeOptions-Create)(aRequest: TRequest, aSubProtocol: string, aCurVersion: Word, aSettings: TWCWebSocketSettings)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWebSocketUpgradeOptions-Destroy)
+* **Destroy**
 
 ## Related links
 * [commonutils::TNetCustomLockedObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetCustomLockedObject)

@@ -4,9 +4,9 @@
 This class is part of [wcConfig](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig) unit.
 ## Ancestor
 
-[TThreadSafeObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadSafeObject)
+This class is part of [wcConfig](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig) unit.
 ## Successors
-* [TWCHTTPConfig](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPConfig)
+* [wcConfig](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig)
 
 ## Attributes
 * [**Root**](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfig-Root): [wcConfig::TWCConfigRecord](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfigRecord)
@@ -16,7 +16,7 @@ This class is part of [wcConfig](https://github.com/iLya2IK/wchttpserver/wiki/wc
 
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfig-Create)(aFileName: string)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfig-Destroy)
+* **Destroy**
 * [**Sync**](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfig-Sync)(Forced: Boolean)
 
 ## Related links

@@ -4,11 +4,11 @@
 This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
 ## Ancestor
 
-[TNetReferencedObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetReferencedObject)
+This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
 ## Successors
-* [TWCWebSocketConnection](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWebSocketConnection)
-* [TWCHTTP11Connection](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCHTTP11Connection)
-* [TWCHTTP2Connection](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Connection)
+* [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
+* [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
+* [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
 
 ## Attributes
 * [**Socket**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection-Socket): Cardinal
@@ -22,7 +22,7 @@ This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wik
 * [**ConsumeNextFrame**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection-ConsumeNextFrame)(Mem: TBufferedStream)
 * [**ReleaseRead**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection-ReleaseRead)(ConsumeResult: TWCConsumeResult)
 * [**SendFrames**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection-SendFrames)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection-Destroy)
+* **Destroy**
 * [**PushFrameFront**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection-PushFrameFront)(fr: TWCRefProtoFrame)
 * [**TryToIdleStep**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection-TryToIdleStep)(TS: QWord): Boolean
 * [**ConnectionAvaible**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection-ConnectionAvaible): Boolean

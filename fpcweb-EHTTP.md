@@ -4,10 +4,10 @@
 This class is part of [fpcweb](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb) unit.
 ## Ancestor
 
-[Exception](https://github.com/iLya2IK/wchttpserver/wiki/Classes-Exception)
+This class is part of [fpcweb](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb) unit.
 ## Successors
-* [EHTTPServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-EHTTPServer)
+* [fpcweb](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb)
 
 ## Related links
 * [AbstractHTTPServer::EHTTPServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-EHTTPServer)
-* [Classes::Exception](https://github.com/iLya2IK/wchttpserver/wiki/Classes-Exception)
+* Classes::Exception

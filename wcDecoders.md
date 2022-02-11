@@ -4,13 +4,13 @@
 ## Overview
 
 ## Classes
-* [TWCClientDecoder](https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders-TWCClientDecoder)
-* [TThreadSafeDecoders](https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders-TThreadSafeDecoders)
+* # wcDecoders
+* # wcDecoders
 
 ## Functions
 
 ## Dependences
-* [Classes](https://github.com/iLya2IK/wchttpserver/wiki/Classes)
+* Classes
 * [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils)
 * [fpcweb](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb)
 

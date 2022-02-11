@@ -4,7 +4,7 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-[TNetCustomLockedObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetCustomLockedObject)
+This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Attributes
 * [**Cache**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebCachedItem-Cache): [commonutils::TRefMemoryStream](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TRefMemoryStream)
 * [**Size**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebCachedItem-Size): QWord
@@ -19,7 +19,7 @@ This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wi
 
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebCachedItem-Create)(aOwner: TWebCacheCollection, aLoc: string, aURI: string)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebCachedItem-Destroy)
+* **Destroy**
 * [**Clear**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebCachedItem-Clear)
 * [**Refresh**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebCachedItem-Refresh)
 

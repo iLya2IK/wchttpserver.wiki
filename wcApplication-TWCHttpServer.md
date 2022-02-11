@@ -4,7 +4,7 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-[TEmbeddedAbsHttpServer](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-TEmbeddedAbsHttpServer)
+This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Attributes
 * [**MaxPreClientsThreads**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServer-MaxPreClientsThreads): Integer
 * [**MaxMainClientsThreads**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServer-MaxMainClientsThreads): Integer
@@ -29,7 +29,7 @@ This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wi
 * [**ServerActive**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServer-ServerActive): Boolean
 * [**DoConnectToSocketRef**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServer-DoConnectToSocketRef)(SockRef: TWCSocketReference)
 * [**DoSendData**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServer-DoSendData)(aConnection: TWCRefConnection)
-* [**Destroy**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServer-Destroy)
+* **Destroy**
 * [**CoolDownIP**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServer-CoolDownIP)(vIP: string, forMinutes: Integer)
 * [**UnfreezeIPs**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServer-UnfreezeIPs)(forSecs: Integer)
 
@@ -37,7 +37,7 @@ This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wi
 * [AbstractHTTPServer::TAbsHTTPConnection](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPConnection)
 * [AbstractHTTPServer::TAbsHTTPConnectionRequest](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPConnectionRequest)
 * [AbstractHTTPServer::TAbsHTTPConnectionResponse](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPConnectionResponse)
-* [Classes::TComponent](https://github.com/iLya2IK/wchttpserver/wiki/Classes-TComponent)
+* Classes::TComponent
 * [commonutils::TLinearJob](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TLinearJob)
 * [commonutils::TSortedJob](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TSortedJob)
 * [CustAbsHTTPApp::TEmbeddedAbsHttpServer](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-TEmbeddedAbsHttpServer)
