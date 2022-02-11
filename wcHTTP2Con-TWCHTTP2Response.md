@@ -4,7 +4,7 @@
 This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
 ## Ancestor
 
-This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
+[TWCHTTP2Block](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Block)
 ## Attributes
 * [**ResponsePushed**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Response-ResponsePushed): Boolean
 

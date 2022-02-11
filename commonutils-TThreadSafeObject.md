@@ -3,13 +3,13 @@
 
 This class is part of [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils) unit.
 ## Successors
-* [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils)
-* [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils)
-* [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils)
-* [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils)
-* [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils)
-* [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils)
-* [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils)
+* [TThreadInteger](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadInteger)
+* [TThreadUtf8String](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadUtf8String)
+* [TThreadWideString](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadWideString)
+* [TWCIPBlocked](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCIPBlocked)
+* [TWCConfig](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfig)
+* [TThreadSafeHTTP2ConnSettings](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TThreadSafeHTTP2ConnSettings)
+* [TThreadSafeConnectionState](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TThreadSafeConnectionState)
 
 ## Related links
 * [commonutils::TThreadInteger](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadInteger)

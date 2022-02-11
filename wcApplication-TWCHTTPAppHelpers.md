@@ -4,7 +4,7 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
+[TThreadSafeFastSeq](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadSafeFastSeq)
 ## Methods
 * [**DoHelp**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPAppHelpers-DoHelp)(aHelperClass: TWCHTTPAppHelperClass, aData: TObject)
 

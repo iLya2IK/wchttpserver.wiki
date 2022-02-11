@@ -4,7 +4,7 @@
 This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
 ## Ancestor
 
-This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
+[TThreadSafeFastSeq](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadSafeFastSeq)
 ## Attributes
 * [**Protocol**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnections-Protocol): [wcNetworking::TWCProtocolHelper](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCProtocolHelper)
 * [**GarbageCollector**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnections-GarbageCollector): TNetReferenceList

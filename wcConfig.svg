@@ -9,9 +9,9 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 302)">
 <title>g</title>
 <polygon fill="white" stroke="transparent" points="-4,4 -4,-302 441,-302 441,4 -4,4"/>
-<!-- 7FFFF6579450 -->
+<!-- 7FFFF6581110 -->
 <g id="node1" class="node">
-<title>7FFFF6579450</title>
+<title>7FFFF6581110</title>
 <g id="a_node1_0"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TFastCollection" xlink:title="commonutils::TFastCollection">
 <polygon fill="#eeeeee" stroke="transparent" points="280,-279.5 280,-296.5 426,-296.5 426,-279.5 280,-279.5"/>
 <text text-anchor="start" x="282" y="-284.9" font-family="Times,serif" font-size="12.00">commonutils::TFastCollection</text>
@@ -19,9 +19,9 @@
 </g>
 <polygon fill="none" stroke="black" points="279,-279 279,-298 427,-298 427,-279 279,-279"/>
 </g>
-<!-- 7FFFF657BE50 -->
+<!-- 7FFFD4307050 -->
 <g id="node2" class="node">
-<title>7FFFF657BE50</title>
+<title>7FFFD4307050</title>
 <g id="a_node2_1"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfigRecord" xlink:title="wcConfig::TWCConfigRecord">
 <polygon fill="#eeeeee" stroke="transparent" points="273,-242.5 273,-259.5 433,-259.5 433,-242.5 273,-242.5"/>
 <text text-anchor="start" x="306" y="-247.9" font-family="Times,serif" font-size="12.00">TWCConfigRecord</text>
@@ -86,9 +86,9 @@
 </g>
 <polygon fill="none" stroke="black" points="272,-42.5 272,-260.5 434,-260.5 434,-42.5 272,-42.5"/>
 </g>
-<!-- 7FFFF657C470 -->
+<!-- 7FFFD4307670 -->
 <g id="node3" class="node">
-<title>7FFFF657C470</title>
+<title>7FFFD4307670</title>
 <g id="a_node3_13"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfigRecords" xlink:title="wcConfig::TWCConfigRecords">
 <polygon fill="#eeeeee" stroke="transparent" points="38.5,-228.5 38.5,-245.5 194.5,-245.5 194.5,-228.5 38.5,-228.5"/>
 <text text-anchor="start" x="67.5" y="-233.9" font-family="Times,serif" font-size="12.00">TWCConfigRecords</text>
@@ -102,21 +102,21 @@
 </g>
 <polygon fill="none" stroke="black" points="37.5,-204.5 37.5,-246.5 195.5,-246.5 195.5,-204.5 37.5,-204.5"/>
 </g>
-<!-- 7FFFF657C470&#45;&gt;7FFFF6579450 -->
+<!-- 7FFFD4307670&#45;&gt;7FFFF6581110 -->
 <g id="edge3" class="edge">
-<title>7FFFF657C470&#45;&gt;7FFFF6579450</title>
+<title>7FFFD4307670&#45;&gt;7FFFF6581110</title>
 <path fill="none" stroke="black" stroke-width="2" d="M117,-246.83C117,-265.11 117,-288.5 117,-288.5 117,-288.5 268.98,-288.5 268.98,-288.5"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="268.98,-292 278.98,-288.5 268.98,-285 268.98,-292"/>
 </g>
-<!-- 7FFFF657C470&#45;&gt;7FFFF657BE50 -->
+<!-- 7FFFD4307670&#45;&gt;7FFFD4307050 -->
 <g id="edge4" class="edge">
-<title>7FFFF657C470:e&#45;&gt;7FFFF657BE50</title>
+<title>7FFFD4307670:e&#45;&gt;7FFFD4307050</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M206.5,-225.5C206.5,-225.5 271.89,-225.5 271.89,-225.5"/>
 <polygon fill="none" stroke="black" points="206.5,-225.5 200.5,-229.5 194.5,-225.5 200.5,-221.5 206.5,-225.5"/>
 </g>
-<!-- 7FFFF657CA90 -->
+<!-- 7FFFD430A0B0 -->
 <g id="node4" class="node">
-<title>7FFFF657CA90</title>
+<title>7FFFD430A0B0</title>
 <g id="a_node4_15"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadSafeObject" xlink:title="commonutils::TThreadSafeObject">
 <polygon fill="#eeeeee" stroke="transparent" points="270,-5.5 270,-22.5 436,-22.5 436,-5.5 270,-5.5"/>
 <text text-anchor="start" x="272.5" y="-10.9" font-family="Times,serif" font-size="12.00">commonutils::TThreadSafeObject</text>
@@ -124,9 +124,9 @@
 </g>
 <polygon fill="none" stroke="black" points="269,-5 269,-24 437,-24 437,-5 269,-5"/>
 </g>
-<!-- 7FFFED34C090 -->
+<!-- 7FFFD430A6D0 -->
 <g id="node5" class="node">
-<title>7FFFED34C090</title>
+<title>7FFFD430A6D0</title>
 <g id="a_node5_16"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfig" xlink:title="wcConfig::TWCConfig">
 <polygon fill="#eeeeee" stroke="transparent" points="1.5,-114.5 1.5,-131.5 232.5,-131.5 232.5,-114.5 1.5,-114.5"/>
 <text text-anchor="start" x="87" y="-119.9" font-family="Times,serif" font-size="12.00">TWCConfig</text>
@@ -166,15 +166,15 @@
 </g>
 <polygon fill="none" stroke="black" points="0,0 0,-133 233,-133 233,0 0,0"/>
 </g>
-<!-- 7FFFED34C090&#45;&gt;7FFFF657BE50 -->
+<!-- 7FFFD430A6D0&#45;&gt;7FFFD4307050 -->
 <g id="edge2" class="edge">
-<title>7FFFED34C090:e&#45;&gt;7FFFF657BE50</title>
+<title>7FFFD430A6D0:e&#45;&gt;7FFFD4307050</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M244.5,-87.75C244.5,-87.75 271.96,-87.75 271.96,-87.75"/>
 <polygon fill="none" stroke="black" points="244.5,-87.75 238.5,-91.75 232.5,-87.75 238.5,-83.75 244.5,-87.75"/>
 </g>
-<!-- 7FFFED34C090&#45;&gt;7FFFF657CA90 -->
+<!-- 7FFFD430A6D0&#45;&gt;7FFFD430A0B0 -->
 <g id="edge1" class="edge">
-<title>7FFFED34C090&#45;&gt;7FFFF657CA90</title>
+<title>7FFFD430A6D0&#45;&gt;7FFFD430A0B0</title>
 <path fill="none" stroke="black" stroke-width="2" d="M233.02,-14.5C233.02,-14.5 258.96,-14.5 258.96,-14.5"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="258.96,-18 268.96,-14.5 258.96,-11 258.96,-18"/>
 </g>

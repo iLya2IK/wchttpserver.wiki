@@ -4,7 +4,7 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
+[TWCMainClientJob](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCMainClientJob)
 ## Attributes
 * [**WrappedJob**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCMainClientWrapperJob-WrappedJob): [wcApplication::TWCMainClientJob](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCMainClientJob)
 

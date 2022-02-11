@@ -4,7 +4,7 @@
 This class is part of [wcDecoders](https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders) unit.
 ## Ancestor
 
-This class is part of [wcDecoders](https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders) unit.
+[TNetCustomLockedObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetCustomLockedObject)
 ## Attributes
 * [**Decoder**](https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders-TThreadSafeDecoders-Decoder): TWCClientDecoderClass
 

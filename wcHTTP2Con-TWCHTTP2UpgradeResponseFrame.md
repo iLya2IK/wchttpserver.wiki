@@ -4,7 +4,7 @@
 This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
 ## Ancestor
 
-This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
+[TWCRefProtoFrame](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefProtoFrame)
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2UpgradeResponseFrame-Create)(Mode: THTTP2OpenMode)
 * [**SaveToStream**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2UpgradeResponseFrame-SaveToStream)(Str: TStream)

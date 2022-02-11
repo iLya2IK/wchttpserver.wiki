@@ -4,7 +4,7 @@
 This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
 ## Ancestor
 
-This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
+[TWCRefConnection](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection)
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCHTTP11Connection-Create)(aOwner: TWCRefConnections, aSocket: TWCSocketReference, aSocketConsume: TRefSocketConsume, aSendData: TRefSendData)
 * [**ConsumeNextFrame**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCHTTP11Connection-ConsumeNextFrame)(Mem: TBufferedStream)

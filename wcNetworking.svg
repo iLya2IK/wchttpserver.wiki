@@ -9,9 +9,9 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 1365.5)">
 <title>g</title>
 <polygon fill="white" stroke="transparent" points="-4,4 -4,-1365.5 1012,-1365.5 1012,4 -4,4"/>
-<!-- 7FFFF6571F90 -->
+<!-- 7FFFF657F8F0 -->
 <g id="node1" class="node">
-<title>7FFFF6571F90</title>
+<title>7FFFF657F8F0</title>
 <g id="a_node1_0"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefProtoFrame" xlink:title="wcNetworking::TWCRefProtoFrame">
 <polygon fill="#eeeeee" stroke="transparent" points="316,-249 316,-266 419,-266 419,-249 316,-249"/>
 <text text-anchor="start" x="318" y="-254.4" font-family="Times,serif" font-size="12.00">TWCRefProtoFrame</text>
@@ -35,9 +35,9 @@
 </g>
 <polygon fill="none" stroke="black" points="314.5,-191 314.5,-267 419.5,-267 419.5,-191 314.5,-191"/>
 </g>
-<!-- 7FFFF657BE50 -->
+<!-- 7FFFF6554EF0 -->
 <g id="node2" class="node">
-<title>7FFFF657BE50</title>
+<title>7FFFF6554EF0</title>
 <g id="a_node2_4"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCStringFrame" xlink:title="wcNetworking::TWCStringFrame">
 <polygon fill="#eeeeee" stroke="transparent" points="50,-454 50,-471 150,-471 150,-454 50,-454"/>
 <text text-anchor="start" x="57" y="-459.4" font-family="Times,serif" font-size="12.00">TWCStringFrame</text>
@@ -71,15 +71,15 @@
 </g>
 <polygon fill="none" stroke="black" points="49,-362 49,-472 151,-472 151,-362 49,-362"/>
 </g>
-<!-- 7FFFF657BE50&#45;&gt;7FFFF6571F90 -->
+<!-- 7FFFF6554EF0&#45;&gt;7FFFF657F8F0 -->
 <g id="edge22" class="edge">
-<title>7FFFF657BE50&#45;&gt;7FFFF6571F90</title>
+<title>7FFFF6554EF0&#45;&gt;7FFFF657F8F0</title>
 <path fill="none" stroke="black" stroke-width="2" d="M151.05,-375C171.36,-375 190,-375 190,-375 190,-375 190,-254 190,-254 190,-254 304.37,-254 304.37,-254"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="304.37,-257.5 314.37,-254 304.37,-250.5 304.37,-257.5"/>
 </g>
-<!-- 7FFFF657C470 -->
+<!-- 7FFFF6555510 -->
 <g id="node3" class="node">
-<title>7FFFF657C470</title>
+<title>7FFFF6555510</title>
 <g id="a_node3_10"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TExtMemoryStream" xlink:title="commonutils::TExtMemoryStream">
 <polygon fill="#eeeeee" stroke="transparent" points="282,-75 282,-92 452,-92 452,-75 282,-75"/>
 <text text-anchor="start" x="284" y="-80.4" font-family="Times,serif" font-size="12.00">commonutils::TExtMemoryStream</text>
@@ -87,9 +87,9 @@
 </g>
 <polygon fill="none" stroke="black" points="281,-74.5 281,-93.5 453,-93.5 453,-74.5 281,-74.5"/>
 </g>
-<!-- 7FFFF657CA90 -->
+<!-- 7FFFD43020B0 -->
 <g id="node4" class="node">
-<title>7FFFF657CA90</title>
+<title>7FFFD43020B0</title>
 <g id="a_node4_11"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCStringsFrame" xlink:title="wcNetworking::TWCStringsFrame">
 <polygon fill="#eeeeee" stroke="transparent" points="22,-98 22,-115 178,-115 178,-98 22,-98"/>
 <text text-anchor="start" x="54.5" y="-103.4" font-family="Times,serif" font-size="12.00">TWCStringsFrame</text>
@@ -124,21 +124,21 @@
 </g>
 <polygon fill="none" stroke="black" points="21,0 21,-116 179,-116 179,0 21,0"/>
 </g>
-<!-- 7FFFF657CA90&#45;&gt;7FFFF6571F90 -->
+<!-- 7FFFD43020B0&#45;&gt;7FFFF657F8F0 -->
 <g id="edge23" class="edge">
-<title>7FFFF657CA90&#45;&gt;7FFFF6571F90</title>
+<title>7FFFD43020B0&#45;&gt;7FFFF657F8F0</title>
 <path fill="none" stroke="black" stroke-width="2" d="M168,-116.28C168,-154.46 168,-197.33 168,-197.33 168,-197.33 304.45,-197.33 304.45,-197.33"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="304.45,-200.83 314.45,-197.33 304.45,-193.83 304.45,-200.83"/>
 </g>
-<!-- 7FFFF657CA90&#45;&gt;7FFFF657C470 -->
+<!-- 7FFFD43020B0&#45;&gt;7FFFF6555510 -->
 <g id="edge24" class="edge">
-<title>7FFFF657CA90:e&#45;&gt;7FFFF657C470</title>
+<title>7FFFD43020B0:e&#45;&gt;7FFFF6555510</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M190,-84C190,-84 280.8,-84 280.8,-84"/>
 <polygon fill="none" stroke="black" points="190,-84 184,-88 178,-84 184,-80 190,-84"/>
 </g>
-<!-- 7FFFED3F46B0 -->
+<!-- 7FFFD4302CF0 -->
 <g id="node5" class="node">
-<title>7FFFED3F46B0</title>
+<title>7FFFD4302CF0</title>
 <g id="a_node5_17"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCStreamFrame" xlink:title="wcNetworking::TWCStreamFrame">
 <polygon fill="#eeeeee" stroke="transparent" points="50,-326 50,-343 150,-343 150,-326 50,-326"/>
 <text text-anchor="start" x="55" y="-331.4" font-family="Times,serif" font-size="12.00">TWCStreamFrame</text>
@@ -173,15 +173,15 @@
 </g>
 <polygon fill="none" stroke="black" points="49,-228 49,-344 151,-344 151,-228 49,-228"/>
 </g>
-<!-- 7FFFED3F46B0&#45;&gt;7FFFF6571F90 -->
+<!-- 7FFFD4302CF0&#45;&gt;7FFFF657F8F0 -->
 <g id="edge21" class="edge">
-<title>7FFFED3F46B0&#45;&gt;7FFFF6571F90</title>
+<title>7FFFD4302CF0&#45;&gt;7FFFF657F8F0</title>
 <path fill="none" stroke="black" stroke-width="2" d="M151.16,-241C151.16,-241 304.18,-241 304.18,-241"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="304.18,-244.5 314.18,-241 304.18,-237.5 304.18,-244.5"/>
 </g>
-<!-- 7FFFED3F4CD0 -->
+<!-- 7FFFD4303310 -->
 <g id="node6" class="node">
-<title>7FFFED3F4CD0</title>
+<title>7FFFD4303310</title>
 <g id="a_node6_23"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefStreamFrame" xlink:title="wcNetworking::TWCRefStreamFrame">
 <polygon fill="#eeeeee" stroke="transparent" points="45,-192 45,-209 155,-209 155,-192 45,-192"/>
 <text text-anchor="start" x="47" y="-197.4" font-family="Times,serif" font-size="12.00">TWCRefStreamFrame</text>
@@ -205,15 +205,15 @@
 </g>
 <polygon fill="none" stroke="black" points="44,-134 44,-210 156,-210 156,-134 44,-134"/>
 </g>
-<!-- 7FFFED3F4CD0&#45;&gt;7FFFF6571F90 -->
+<!-- 7FFFD4303310&#45;&gt;7FFFF657F8F0 -->
 <g id="edge17" class="edge">
-<title>7FFFED3F4CD0&#45;&gt;7FFFF6571F90</title>
+<title>7FFFD4303310&#45;&gt;7FFFF657F8F0</title>
 <path fill="none" stroke="black" stroke-width="2" d="M156.3,-203.67C156.3,-203.67 304.41,-203.67 304.41,-203.67"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="304.41,-207.17 314.41,-203.67 304.41,-200.17 304.41,-207.17"/>
 </g>
-<!-- 7FFFED3F52F0 -->
+<!-- 7FFFD4303930 -->
 <g id="node7" class="node">
-<title>7FFFED3F52F0</title>
+<title>7FFFD4303930</title>
 <g id="a_node7_27"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetReferencedObject" xlink:title="commonutils::TNetReferencedObject">
 <polygon fill="#eeeeee" stroke="transparent" points="827,-770 827,-787 1007,-787 1007,-770 827,-770"/>
 <text text-anchor="start" x="829" y="-775.4" font-family="Times,serif" font-size="12.00">commonutils::TNetReferencedObject</text>
@@ -221,9 +221,9 @@
 </g>
 <polygon fill="none" stroke="black" points="826,-769.5 826,-788.5 1008,-788.5 1008,-769.5 826,-769.5"/>
 </g>
-<!-- 7FFFED3F5910 -->
+<!-- 7FFFD4303F50 -->
 <g id="node8" class="node">
-<title>7FFFED3F5910</title>
+<title>7FFFD4303F50</title>
 <g id="a_node8_28"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRequestRefWrapper" xlink:title="wcNetworking::TWCRequestRefWrapper">
 <polygon fill="#eeeeee" stroke="transparent" points="585,-807 585,-824 739,-824 739,-807 585,-807"/>
 <text text-anchor="start" x="601.5" y="-812.4" font-family="Times,serif" font-size="12.00">TWCRequestRefWrapper</text>
@@ -252,15 +252,15 @@
 </g>
 <polygon fill="none" stroke="black" points="584,-732.5 584,-825.5 740,-825.5 740,-732.5 584,-732.5"/>
 </g>
-<!-- 7FFFED3F5910&#45;&gt;7FFFED3F52F0 -->
+<!-- 7FFFD4303F50&#45;&gt;7FFFD4303930 -->
 <g id="edge18" class="edge">
-<title>7FFFED3F5910&#45;&gt;7FFFED3F52F0</title>
+<title>7FFFD4303F50&#45;&gt;7FFFD4303930</title>
 <path fill="none" stroke="black" stroke-width="2" d="M740.24,-779C740.24,-779 815.94,-779 815.94,-779"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="815.94,-782.5 825.94,-779 815.94,-775.5 815.94,-782.5"/>
 </g>
-<!-- 7FFFED3F5F30 -->
+<!-- 7FFFD4304570 -->
 <g id="node9" class="node">
-<title>7FFFED3F5F30</title>
+<title>7FFFD4304570</title>
 <g id="a_node9_33"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPCombinedContent" xlink:title="AbstractHTTPServer::TAbsHTTPCombinedContent">
 <polygon fill="#eeeeee" stroke="transparent" points="535,-890 535,-907 789,-907 789,-890 535,-890"/>
 <text text-anchor="start" x="537" y="-895.4" font-family="Times,serif" font-size="12.00">AbstractHTTPServer::TAbsHTTPCombinedContent</text>
@@ -280,9 +280,9 @@
 </g>
 <polygon fill="none" stroke="black" points="534,-843.5 534,-908.5 790,-908.5 790,-843.5 534,-843.5"/>
 </g>
-<!-- 7FFFED3F6550 -->
+<!-- 7FFFD4304B90 -->
 <g id="node10" class="node">
-<title>7FFFED3F6550</title>
+<title>7FFFD4304B90</title>
 <g id="a_node10_36"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCContent" xlink:title="wcNetworking::TWCContent">
 <polygon fill="#eeeeee" stroke="transparent" points="268,-811 268,-828 467,-828 467,-811 268,-811"/>
 <text text-anchor="start" x="335.5" y="-816.4" font-family="Times,serif" font-size="12.00">TWCContent</text>
@@ -312,21 +312,21 @@
 </g>
 <polygon fill="none" stroke="black" points="266.5,-730.5 266.5,-829.5 467.5,-829.5 467.5,-730.5 266.5,-730.5"/>
 </g>
-<!-- 7FFFED3F6550&#45;&gt;7FFFED3F5910 -->
+<!-- 7FFFD4304B90&#45;&gt;7FFFD4303F50 -->
 <g id="edge11" class="edge">
-<title>7FFFED3F6550:e&#45;&gt;7FFFED3F5910</title>
+<title>7FFFD4304B90:e&#45;&gt;7FFFD4303F50</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M479,-779C479,-779 583.81,-779 583.81,-779"/>
 <polygon fill="none" stroke="black" points="479,-779 473,-783 467,-779 473,-775 479,-779"/>
 </g>
-<!-- 7FFFED3F6550&#45;&gt;7FFFED3F5F30 -->
+<!-- 7FFFD4304B90&#45;&gt;7FFFD4304570 -->
 <g id="edge10" class="edge">
-<title>7FFFED3F6550&#45;&gt;7FFFED3F5F30</title>
+<title>7FFFD4304B90&#45;&gt;7FFFD4304570</title>
 <path fill="none" stroke="black" stroke-width="2" d="M461,-829.69C461,-853.11 461,-876 461,-876 461,-876 523.85,-876 523.85,-876"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="523.85,-879.5 533.85,-876 523.85,-872.5 523.85,-879.5"/>
 </g>
-<!-- 7FFFED3F6B70 -->
+<!-- 7FFFD43051B0 -->
 <g id="node11" class="node">
-<title>7FFFED3F6B70</title>
+<title>7FFFD43051B0</title>
 <g id="a_node11_41"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPConnectionRequest" xlink:title="AbstractHTTPServer::TAbsHTTPConnectionRequest">
 <polygon fill="#eeeeee" stroke="transparent" points="237,-383 237,-400 497,-400 497,-383 237,-383"/>
 <text text-anchor="start" x="239" y="-388.4" font-family="Times,serif" font-size="12.00">AbstractHTTPServer::TAbsHTTPConnectionRequest</text>
@@ -361,9 +361,9 @@
 <polyline fill="none" stroke="black" points="497,-292 237,-292 "/>
 <polygon fill="none" stroke="black" points="236,-285 236,-401 498,-401 498,-285 236,-285"/>
 </g>
-<!-- 7FFFED3F83F0 -->
+<!-- 7FFFD428F050 -->
 <g id="node15" class="node">
-<title>7FFFED3F83F0</title>
+<title>7FFFD428F050</title>
 <g id="a_node15_47"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPConnection" xlink:title="AbstractHTTPServer::TAbsHTTPConnection">
 <polygon fill="#eeeeee" stroke="transparent" points="551,-358 551,-375 773,-375 773,-358 551,-358"/>
 <text text-anchor="start" x="553" y="-363.4" font-family="Times,serif" font-size="12.00">AbstractHTTPServer::TAbsHTTPConnection</text>
@@ -398,15 +398,15 @@
 </g>
 <polygon fill="none" stroke="black" points="550,-260 550,-376 774,-376 774,-260 550,-260"/>
 </g>
-<!-- 7FFFED3F6B70&#45;&gt;7FFFED3F83F0 -->
+<!-- 7FFFD43051B0&#45;&gt;7FFFD428F050 -->
 <g id="edge2" class="edge">
-<title>7FFFED3F6B70:e&#45;&gt;7FFFED3F83F0</title>
+<title>7FFFD43051B0:e&#45;&gt;7FFFD428F050</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M509,-330.5C509,-330.5 549.66,-330.5 549.66,-330.5"/>
 <polygon fill="none" stroke="black" points="509,-330.5 503,-334.5 497,-330.5 503,-326.5 509,-330.5"/>
 </g>
-<!-- 7FFFED3F7190 -->
+<!-- 7FFFD43057D0 -->
 <g id="node12" class="node">
-<title>7FFFED3F7190</title>
+<title>7FFFD43057D0</title>
 <g id="a_node12_53"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCConnectionRequest" xlink:title="wcNetworking::TWCConnectionRequest">
 <polygon fill="#eeeeee" stroke="transparent" points="28,-669 28,-686 173,-686 173,-669 28,-669"/>
 <text text-anchor="start" x="41" y="-674.4" font-family="Times,serif" font-size="12.00">TWCConnectionRequest</text>
@@ -426,21 +426,21 @@
 </g>
 <polygon fill="none" stroke="black" points="26.5,-622.5 26.5,-687.5 173.5,-687.5 173.5,-622.5 26.5,-622.5"/>
 </g>
-<!-- 7FFFED3F7190&#45;&gt;7FFFED3F6550 -->
+<!-- 7FFFD43057D0&#45;&gt;7FFFD4304B90 -->
 <g id="edge9" class="edge">
-<title>7FFFED3F7190:e&#45;&gt;7FFFED3F6550</title>
+<title>7FFFD43057D0:e&#45;&gt;7FFFD4304B90</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M185,-676.75C185,-676.75 367,-676.75 367,-676.75 367,-676.75 367,-703.99 367,-730.49"/>
 <polygon fill="none" stroke="black" points="185,-676.75 179,-680.75 173,-676.75 179,-672.75 185,-676.75"/>
 </g>
-<!-- 7FFFED3F7190&#45;&gt;7FFFED3F6B70 -->
+<!-- 7FFFD43057D0&#45;&gt;7FFFD43051B0 -->
 <g id="edge8" class="edge">
-<title>7FFFED3F7190&#45;&gt;7FFFED3F6B70</title>
+<title>7FFFD43057D0&#45;&gt;7FFFD43051B0</title>
 <path fill="none" stroke="black" stroke-width="2" d="M162,-622.26C162,-550.96 162,-388 162,-388 162,-388 225.72,-388 225.72,-388"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="225.72,-391.5 235.72,-388 225.72,-384.5 225.72,-391.5"/>
 </g>
-<!-- 7FFFED3F77B0 -->
+<!-- 7FFFD4305DF0 -->
 <g id="node13" class="node">
-<title>7FFFED3F77B0</title>
+<title>7FFFD4305DF0</title>
 <g id="a_node13_56"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-TSocketStream" xlink:title="fpcweb::TSocketStream">
 <polygon fill="#eeeeee" stroke="transparent" points="858,-478 858,-495 976,-495 976,-478 858,-478"/>
 <text text-anchor="start" x="860" y="-483.4" font-family="Times,serif" font-size="12.00">fpcweb::TSocketStream</text>
@@ -448,9 +448,9 @@
 </g>
 <polygon fill="none" stroke="black" points="857,-477.5 857,-496.5 977,-496.5 977,-477.5 857,-477.5"/>
 </g>
-<!-- 7FFFED3F7DD0 -->
+<!-- 7FFFD4306410 -->
 <g id="node14" class="node">
-<title>7FFFED3F7DD0</title>
+<title>7FFFD4306410</title>
 <g id="a_node14_57"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCSocketReference" xlink:title="wcNetworking::TWCSocketReference">
 <polygon fill="#eeeeee" stroke="transparent" points="597,-696 597,-713 727,-713 727,-696 597,-696"/>
 <text text-anchor="start" x="609" y="-701.4" font-family="Times,serif" font-size="12.00">TWCSocketReference</text>
@@ -545,27 +545,27 @@
 </g>
 <polygon fill="none" stroke="black" points="596,-394 596,-714 728,-714 728,-394 596,-394"/>
 </g>
-<!-- 7FFFED3F7DD0&#45;&gt;7FFFED3F52F0 -->
+<!-- 7FFFD4306410&#45;&gt;7FFFD4303930 -->
 <g id="edge19" class="edge">
-<title>7FFFED3F7DD0&#45;&gt;7FFFED3F52F0</title>
+<title>7FFFD4306410&#45;&gt;7FFFD4303930</title>
 <path fill="none" stroke="black" stroke-width="2" d="M728,-605.25C779.38,-605.25 842,-605.25 842,-605.25 842,-605.25 842,-759.41 842,-759.41"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="838.5,-759.41 842,-769.41 845.5,-759.41 838.5,-759.41"/>
 </g>
-<!-- 7FFFED3F7DD0&#45;&gt;7FFFED3F77B0 -->
+<!-- 7FFFD4306410&#45;&gt;7FFFD4305DF0 -->
 <g id="edge20" class="edge">
-<title>7FFFED3F7DD0:e&#45;&gt;7FFFED3F77B0</title>
+<title>7FFFD4306410:e&#45;&gt;7FFFD4305DF0</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M739,-490.17C739,-490.17 856.88,-490.17 856.88,-490.17"/>
 <polygon fill="none" stroke="black" points="739,-490.17 733,-494.17 727,-490.17 733,-486.17 739,-490.17"/>
 </g>
-<!-- 7FFFED3F83F0&#45;&gt;7FFFED3F77B0 -->
+<!-- 7FFFD428F050&#45;&gt;7FFFD4305DF0 -->
 <g id="edge1" class="edge">
-<title>7FFFED3F83F0:e&#45;&gt;7FFFED3F77B0</title>
+<title>7FFFD428F050:e&#45;&gt;7FFFD4305DF0</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M757,-304C757,-304 757,-483.83 757,-483.83 757,-483.83 811.57,-483.83 856.97,-483.83"/>
 <polygon fill="none" stroke="black" points="757,-304 753,-298 757,-292 761,-298 757,-304"/>
 </g>
-<!-- 7FFFED3F8A10 -->
+<!-- 7FFFD428F670 -->
 <g id="node16" class="node">
-<title>7FFFED3F8A10</title>
+<title>7FFFD428F670</title>
 <g id="a_node16_75"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection" xlink:title="wcNetworking::TWCRefConnection">
 <polygon fill="#eeeeee" stroke="transparent" points="558,-1161 558,-1178 766,-1178 766,-1161 558,-1161"/>
 <text text-anchor="start" x="613" y="-1166.4" font-family="Times,serif" font-size="12.00">TWCRefConnection</text>
@@ -640,15 +640,15 @@
 </g>
 <polygon fill="none" stroke="black" points="557,-927 557,-1179 767,-1179 767,-927 557,-927"/>
 </g>
-<!-- 7FFFED3F8A10&#45;&gt;7FFFED3F52F0 -->
+<!-- 7FFFD428F670&#45;&gt;7FFFD4303930 -->
 <g id="edge14" class="edge">
-<title>7FFFED3F8A10&#45;&gt;7FFFED3F52F0</title>
+<title>7FFFD428F670&#45;&gt;7FFFD4303930</title>
 <path fill="none" stroke="black" stroke-width="2" d="M767.19,-1053C837.43,-1053 917,-1053 917,-1053 917,-1053 917,-798.75 917,-798.75"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="920.5,-798.75 917,-788.75 913.5,-798.75 920.5,-798.75"/>
 </g>
-<!-- 7FFFED3F9450 -->
+<!-- 7FFFD428FC90 -->
 <g id="node17" class="node">
-<title>7FFFED3F9450</title>
+<title>7FFFD428FC90</title>
 <g id="a_node17_89"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCConnection" xlink:title="wcNetworking::TWCConnection">
 <polygon fill="#eeeeee" stroke="transparent" points="262,-648 262,-665 472,-665 472,-648 262,-648"/>
 <text text-anchor="start" x="326" y="-653.4" font-family="Times,serif" font-size="12.00">TWCConnection</text>
@@ -693,33 +693,33 @@
 </g>
 <polygon fill="none" stroke="black" points="261,-516 261,-666 473,-666 473,-516 261,-516"/>
 </g>
-<!-- 7FFFED3F9450&#45;&gt;7FFFED3F5910 -->
+<!-- 7FFFD428FC90&#45;&gt;7FFFD4303F50 -->
 <g id="edge7" class="edge">
-<title>7FFFED3F9450:e&#45;&gt;7FFFED3F5910</title>
+<title>7FFFD428FC90:e&#45;&gt;7FFFD4303F50</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M484,-636C484,-636 590,-636 590,-636 590,-636 590,-690.47 590,-732.18"/>
 <polygon fill="none" stroke="black" points="484,-636 478,-640 472,-636 478,-632 484,-636"/>
 </g>
-<!-- 7FFFED3F9450&#45;&gt;7FFFED3F7DD0 -->
+<!-- 7FFFD428FC90&#45;&gt;7FFFD4306410 -->
 <g id="edge5" class="edge">
-<title>7FFFED3F9450:e&#45;&gt;7FFFED3F7DD0</title>
+<title>7FFFD428FC90:e&#45;&gt;7FFFD4306410</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M484,-606C484,-606 595.81,-606 595.81,-606"/>
 <polygon fill="none" stroke="black" points="484,-606 478,-610 472,-606 478,-602 484,-606"/>
 </g>
-<!-- 7FFFED3F9450&#45;&gt;7FFFED3F83F0 -->
+<!-- 7FFFD428FC90&#45;&gt;7FFFD428F050 -->
 <g id="edge4" class="edge">
-<title>7FFFED3F9450&#45;&gt;7FFFED3F83F0</title>
+<title>7FFFD428FC90&#45;&gt;7FFFD428F050</title>
 <path fill="none" stroke="black" stroke-width="2" d="M473.15,-576C521.02,-576 567,-576 567,-576 567,-576 567,-386.22 567,-386.22"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="570.5,-386.22 567,-376.22 563.5,-386.22 570.5,-386.22"/>
 </g>
-<!-- 7FFFED3F9450&#45;&gt;7FFFED3F8A10 -->
+<!-- 7FFFD428FC90&#45;&gt;7FFFD428F670 -->
 <g id="edge6" class="edge">
-<title>7FFFED3F9450:e&#45;&gt;7FFFED3F8A10</title>
+<title>7FFFD428FC90:e&#45;&gt;7FFFD428F670</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M484,-546C484,-546 486,-546 486,-546 486,-546 486,-975.25 486,-975.25 486,-975.25 519.24,-975.25 556.83,-975.25"/>
 <polygon fill="none" stroke="black" points="484,-546 478,-550 472,-546 478,-542 484,-546"/>
 </g>
-<!-- 7FFFED35A050 -->
+<!-- 7FFFD42902B0 -->
 <g id="node18" class="node">
-<title>7FFFED35A050</title>
+<title>7FFFD42902B0</title>
 <g id="a_node18_97"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadSafeObject" xlink:title="commonutils::TThreadSafeObject">
 <polygon fill="#eeeeee" stroke="transparent" points="284,-1101 284,-1118 450,-1118 450,-1101 284,-1101"/>
 <text text-anchor="start" x="286.5" y="-1106.4" font-family="Times,serif" font-size="12.00">commonutils::TThreadSafeObject</text>
@@ -727,9 +727,9 @@
 </g>
 <polygon fill="none" stroke="black" points="283,-1100.5 283,-1119.5 451,-1119.5 451,-1100.5 283,-1100.5"/>
 </g>
-<!-- 7FFFED35A670 -->
+<!-- 7FFFD42908D0 -->
 <g id="node19" class="node">
-<title>7FFFED35A670</title>
+<title>7FFFD42908D0</title>
 <g id="a_node19_98"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TThreadSafeConnectionState" xlink:title="wcNetworking::TThreadSafeConnectionState">
 <polygon fill="#eeeeee" stroke="transparent" points="22,-1124 22,-1141 179,-1141 179,-1124 22,-1124"/>
 <text text-anchor="start" x="29.5" y="-1129.4" font-family="Times,serif" font-size="12.00">TThreadSafeConnectionState</text>
@@ -749,15 +749,15 @@
 </g>
 <polygon fill="none" stroke="black" points="20.5,-1077.5 20.5,-1142.5 179.5,-1142.5 179.5,-1077.5 20.5,-1077.5"/>
 </g>
-<!-- 7FFFED35A670&#45;&gt;7FFFED35A050 -->
+<!-- 7FFFD42908D0&#45;&gt;7FFFD42902B0 -->
 <g id="edge3" class="edge">
-<title>7FFFED35A670&#45;&gt;7FFFED35A050</title>
+<title>7FFFD42908D0&#45;&gt;7FFFD42902B0</title>
 <path fill="none" stroke="black" stroke-width="2" d="M179.75,-1110C179.75,-1110 272.56,-1110 272.56,-1110"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="272.56,-1113.5 282.56,-1110 272.56,-1106.5 272.56,-1113.5"/>
 </g>
-<!-- 7FFFED35AC90 -->
+<!-- 7FFFD4290EF0 -->
 <g id="node20" class="node">
-<title>7FFFED35AC90</title>
+<title>7FFFD4290EF0</title>
 <g id="a_node20_101"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCHTTP11Connection" xlink:title="wcNetworking::TWCHTTP11Connection">
 <polygon fill="#eeeeee" stroke="transparent" points="302,-1064 302,-1081 432,-1081 432,-1064 302,-1064"/>
 <text text-anchor="start" x="305" y="-1069.4" font-family="Times,serif" font-size="12.00">TWCHTTP11Connection</text>
@@ -776,15 +776,15 @@
 </g>
 <polygon fill="none" stroke="black" points="301,-1023.5 301,-1082.5 433,-1082.5 433,-1023.5 301,-1023.5"/>
 </g>
-<!-- 7FFFED35AC90&#45;&gt;7FFFED3F8A10 -->
+<!-- 7FFFD4290EF0&#45;&gt;7FFFD428F670 -->
 <g id="edge12" class="edge">
-<title>7FFFED35AC90&#45;&gt;7FFFED3F8A10</title>
+<title>7FFFD4290EF0&#45;&gt;7FFFD428F670</title>
 <path fill="none" stroke="black" stroke-width="2" d="M433.2,-1053C433.2,-1053 546.94,-1053 546.94,-1053"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="546.94,-1056.5 556.94,-1053 546.94,-1049.5 546.94,-1056.5"/>
 </g>
-<!-- 7FFFED35B2B0 -->
+<!-- 7FFFD4291510 -->
 <g id="node21" class="node">
-<title>7FFFED35B2B0</title>
+<title>7FFFD4291510</title>
 <g id="a_node21_104"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetCustomLockedObject" xlink:title="commonutils::TNetCustomLockedObject">
 <polygon fill="#eeeeee" stroke="transparent" points="562,-1303 562,-1320 762,-1320 762,-1303 562,-1303"/>
 <text text-anchor="start" x="564" y="-1308.4" font-family="Times,serif" font-size="12.00">commonutils::TNetCustomLockedObject</text>
@@ -792,9 +792,9 @@
 </g>
 <polygon fill="none" stroke="black" points="561,-1302.5 561,-1321.5 763,-1321.5 763,-1302.5 561,-1302.5"/>
 </g>
-<!-- 7FFFED35B8D0 -->
+<!-- 7FFFD4291B30 -->
 <g id="node22" class="node">
-<title>7FFFED35B8D0</title>
+<title>7FFFD4291B30</title>
 <g id="a_node22_105"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCProtocolHelper" xlink:title="wcNetworking::TWCProtocolHelper">
 <polygon fill="#eeeeee" stroke="transparent" points="315,-1303 315,-1320 419,-1320 419,-1303 315,-1303"/>
 <text text-anchor="start" x="317.5" y="-1308.4" font-family="Times,serif" font-size="12.00">TWCProtocolHelper</text>
@@ -802,15 +802,15 @@
 </g>
 <polygon fill="none" stroke="black" points="314,-1302.5 314,-1321.5 420,-1321.5 420,-1302.5 314,-1302.5"/>
 </g>
-<!-- 7FFFED35B8D0&#45;&gt;7FFFED35B2B0 -->
+<!-- 7FFFD4291B30&#45;&gt;7FFFD4291510 -->
 <g id="edge13" class="edge">
-<title>7FFFED35B8D0&#45;&gt;7FFFED35B2B0</title>
+<title>7FFFD4291B30&#45;&gt;7FFFD4291510</title>
 <path fill="none" stroke="black" stroke-width="2" d="M420.08,-1312C420.08,-1312 550.72,-1312 550.72,-1312"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="550.72,-1315.5 560.72,-1312 550.72,-1308.5 550.72,-1315.5"/>
 </g>
-<!-- 7FFFED35BEF0 -->
+<!-- 7FFFD4292150 -->
 <g id="node23" class="node">
-<title>7FFFED35BEF0</title>
+<title>7FFFD4292150</title>
 <g id="a_node23_106"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadSafeFastSeq" xlink:title="commonutils::TThreadSafeFastSeq">
 <polygon fill="#eeeeee" stroke="transparent" points="282,-1252 282,-1269 452,-1269 452,-1252 282,-1252"/>
 <text text-anchor="start" x="284" y="-1257.4" font-family="Times,serif" font-size="12.00">commonutils::TThreadSafeFastSeq</text>
@@ -818,9 +818,9 @@
 </g>
 <polygon fill="none" stroke="black" points="281,-1251.5 281,-1270.5 453,-1270.5 453,-1251.5 281,-1251.5"/>
 </g>
-<!-- 7FFFED35C510 -->
+<!-- 7FFFD4292770 -->
 <g id="node24" class="node">
-<title>7FFFED35C510</title>
+<title>7FFFD4292770</title>
 <g id="a_node24_107"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnections" xlink:title="wcNetworking::TWCRefConnections">
 <polygon fill="#eeeeee" stroke="transparent" points="1,-1343 1,-1360 199,-1360 199,-1343 1,-1343"/>
 <text text-anchor="start" x="48.5" y="-1348.4" font-family="Times,serif" font-size="12.00">TWCRefConnections</text>
@@ -880,15 +880,15 @@
 </g>
 <polygon fill="none" stroke="black" points="0,-1160.5 0,-1361.5 200,-1361.5 200,-1160.5 0,-1160.5"/>
 </g>
-<!-- 7FFFED35C510&#45;&gt;7FFFED35B8D0 -->
+<!-- 7FFFD4292770&#45;&gt;7FFFD4291B30 -->
 <g id="edge16" class="edge">
-<title>7FFFED35C510:e&#45;&gt;7FFFED35B8D0</title>
+<title>7FFFD4292770:e&#45;&gt;7FFFD4291B30</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M211,-1312C211,-1312 313.84,-1312 313.84,-1312"/>
 <polygon fill="none" stroke="black" points="211,-1312 205,-1316 199,-1312 205,-1308 211,-1312"/>
 </g>
-<!-- 7FFFED35C510&#45;&gt;7FFFED35BEF0 -->
+<!-- 7FFFD4292770&#45;&gt;7FFFD4292150 -->
 <g id="edge15" class="edge">
-<title>7FFFED35C510&#45;&gt;7FFFED35BEF0</title>
+<title>7FFFD4292770&#45;&gt;7FFFD4292150</title>
 <path fill="none" stroke="black" stroke-width="2" d="M200.18,-1261C200.18,-1261 270.71,-1261 270.71,-1261"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="270.71,-1264.5 280.71,-1261 270.71,-1257.5 270.71,-1264.5"/>
 </g>

@@ -4,7 +4,7 @@
 This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
 ## Ancestor
 
-This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
+[TWCRefConnection](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection)
 ## Attributes
 * [**HTTP2Settings**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Connection-HTTP2Settings): [wcHTTP2Con::TWCHTTP2Settings](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Settings)
 * [**Streams**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Connection-Streams): [wcHTTP2Con::TWCHTTP2Streams](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Streams)

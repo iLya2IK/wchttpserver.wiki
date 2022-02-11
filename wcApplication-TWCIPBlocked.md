@@ -4,7 +4,7 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
+[TThreadSafeObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadSafeObject)
 ## Attributes
 * [**IP**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCIPBlocked-IP): string
 

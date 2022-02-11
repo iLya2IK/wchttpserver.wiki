@@ -9,9 +9,9 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 743)">
 <title>g</title>
 <polygon fill="white" stroke="transparent" points="-4,4 -4,-743 547,-743 547,4 -4,4"/>
-<!-- 7FFFF657F3F0 -->
+<!-- 7FFFF657ABB0 -->
 <g id="node1" class="node">
-<title>7FFFF657F3F0</title>
+<title>7FFFF657ABB0</title>
 <g id="a_node1_0"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsCustomHttpServer" xlink:title="AbstractHTTPServer::TAbsCustomHttpServer">
 <polygon fill="#eeeeee" stroke="transparent" points="250,-284.5 250,-301.5 542,-301.5 542,-284.5 250,-284.5"/>
 <text text-anchor="start" x="285.5" y="-289.9" font-family="Times,serif" font-size="12.00">AbstractHTTPServer::TAbsCustomHttpServer</text>
@@ -101,9 +101,9 @@
 </g>
 <polygon fill="none" stroke="black" points="249,0 249,-303 543,-303 543,0 249,0"/>
 </g>
-<!-- 7FFFF657FA10 -->
+<!-- 7FFFF6580410 -->
 <g id="node2" class="node">
-<title>7FFFF657FA10</title>
+<title>7FFFF6580410</title>
 <g id="a_node2_17"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-TEmbeddedAbsHttpServer" xlink:title="CustAbsHTTPApp::TEmbeddedAbsHttpServer">
 <polygon fill="#eeeeee" stroke="transparent" points="39.5,-142.5 39.5,-159.5 173.5,-159.5 173.5,-142.5 39.5,-142.5"/>
 <text text-anchor="start" x="41.5" y="-147.9" font-family="Times,serif" font-size="12.00">TEmbeddedAbsHttpServer</text>
@@ -111,15 +111,15 @@
 </g>
 <polygon fill="none" stroke="black" points="38.5,-142 38.5,-161 174.5,-161 174.5,-142 38.5,-142"/>
 </g>
-<!-- 7FFFF657FA10&#45;&gt;7FFFF657F3F0 -->
+<!-- 7FFFF6580410&#45;&gt;7FFFF657ABB0 -->
 <g id="edge4" class="edge">
-<title>7FFFF657FA10&#45;&gt;7FFFF657F3F0</title>
+<title>7FFFF6580410&#45;&gt;7FFFF657ABB0</title>
 <path fill="none" stroke="black" stroke-width="2" d="M174.74,-151.5C174.74,-151.5 238.9,-151.5 238.9,-151.5"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="238.9,-155 248.9,-151.5 238.9,-148 238.9,-155"/>
 </g>
-<!-- 7FFFF65770D0 -->
+<!-- 7FFFF6580A30 -->
 <g id="node3" class="node">
-<title>7FFFF65770D0</title>
+<title>7FFFF6580A30</title>
 <g id="a_node3_18"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-TWebHandler" xlink:title="fpcweb::TWebHandler">
 <polygon fill="#eeeeee" stroke="transparent" points="339,-321.5 339,-338.5 453,-338.5 453,-321.5 339,-321.5"/>
 <text text-anchor="start" x="341.5" y="-326.9" font-family="Times,serif" font-size="12.00">fpcweb::TWebHandler</text>
@@ -127,9 +127,9 @@
 </g>
 <polygon fill="none" stroke="black" points="338,-321 338,-340 454,-340 454,-321 338,-321"/>
 </g>
-<!-- 7FFFF65776F0 -->
+<!-- 7FFFF6581050 -->
 <g id="node4" class="node">
-<title>7FFFF65776F0</title>
+<title>7FFFF6581050</title>
 <g id="a_node4_19"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-TAbsHTTPServerHandler" xlink:title="CustAbsHTTPApp::TAbsHTTPServerHandler">
 <polygon fill="#eeeeee" stroke="transparent" points="1.5,-446.5 1.5,-463.5 212.5,-463.5 212.5,-446.5 1.5,-446.5"/>
 <text text-anchor="start" x="44" y="-451.9" font-family="Times,serif" font-size="12.00">TAbsHTTPServerHandler</text>
@@ -209,15 +209,15 @@
 </g>
 <polygon fill="none" stroke="black" points="0,-196 0,-465 213,-465 213,-196 0,-196"/>
 </g>
-<!-- 7FFFF65776F0&#45;&gt;7FFFF65770D0 -->
+<!-- 7FFFF6581050&#45;&gt;7FFFF6580A30 -->
 <g id="edge2" class="edge">
-<title>7FFFF65776F0&#45;&gt;7FFFF65770D0</title>
+<title>7FFFF6581050&#45;&gt;7FFFF6580A30</title>
 <path fill="none" stroke="black" stroke-width="2" d="M213.07,-330.5C213.07,-330.5 327.96,-330.5 327.96,-330.5"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="327.96,-334 337.96,-330.5 327.96,-327 327.96,-334"/>
 </g>
-<!-- 7FFFF6577D10 -->
+<!-- 7FFFF6581670 -->
 <g id="node5" class="node">
-<title>7FFFF6577D10</title>
+<title>7FFFF6581670</title>
 <g id="a_node5_34"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-TCustomWebApplication" xlink:title="fpcweb::TCustomWebApplication">
 <polygon fill="#eeeeee" stroke="transparent" points="312,-583.5 312,-600.5 480,-600.5 480,-583.5 312,-583.5"/>
 <text text-anchor="start" x="314.5" y="-588.9" font-family="Times,serif" font-size="12.00">fpcweb::TCustomWebApplication</text>
@@ -225,9 +225,9 @@
 </g>
 <polygon fill="none" stroke="black" points="311,-583 311,-602 481,-602 481,-583 311,-583"/>
 </g>
-<!-- 7FFFED3F3070 -->
+<!-- 7FFFD4291090 -->
 <g id="node6" class="node">
-<title>7FFFED3F3070</title>
+<title>7FFFD4291090</title>
 <g id="a_node6_35"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-TCustomAbsHTTPApplication" xlink:title="CustAbsHTTPApp::TCustomAbsHTTPApplication">
 <polygon fill="#eeeeee" stroke="transparent" points="13.5,-683.5 13.5,-700.5 200.5,-700.5 200.5,-683.5 13.5,-683.5"/>
 <text text-anchor="start" x="33" y="-688.9" font-family="Times,serif" font-size="12.00">TCustomAbsHTTPApplication</text>
@@ -292,15 +292,15 @@
 </g>
 <polygon fill="none" stroke="black" points="12,-483.5 12,-701.5 201,-701.5 201,-483.5 12,-483.5"/>
 </g>
-<!-- 7FFFED3F3070&#45;&gt;7FFFF6577D10 -->
+<!-- 7FFFD4291090&#45;&gt;7FFFF6581670 -->
 <g id="edge3" class="edge">
-<title>7FFFED3F3070&#45;&gt;7FFFF6577D10</title>
+<title>7FFFD4291090&#45;&gt;7FFFF6581670</title>
 <path fill="none" stroke="black" stroke-width="2" d="M201.29,-592.5C201.29,-592.5 300.77,-592.5 300.77,-592.5"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="300.77,-596 310.77,-592.5 300.77,-589 300.77,-596"/>
 </g>
-<!-- 7FFFED3F3690 -->
+<!-- 7FFFD42916B0 -->
 <g id="node7" class="node">
-<title>7FFFED3F3690</title>
+<title>7FFFD42916B0</title>
 <g id="a_node7_47"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-ESocketError" xlink:title="fpcweb::ESocketError">
 <polygon fill="#eeeeee" stroke="transparent" points="341,-720.5 341,-737.5 451,-737.5 451,-720.5 341,-720.5"/>
 <text text-anchor="start" x="343" y="-725.9" font-family="Times,serif" font-size="12.00">fpcweb::ESocketError</text>
@@ -308,9 +308,9 @@
 </g>
 <polygon fill="none" stroke="black" points="340,-720 340,-739 452,-739 452,-720 340,-720"/>
 </g>
-<!-- 7FFFED3F3CB0 -->
+<!-- 7FFFD4291CD0 -->
 <g id="node8" class="node">
-<title>7FFFED3F3CB0</title>
+<title>7FFFD4291CD0</title>
 <g id="a_node8_48"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-EServerStopped" xlink:title="CustAbsHTTPApp::EServerStopped">
 <polygon fill="#eeeeee" stroke="transparent" points="65.5,-720.5 65.5,-737.5 147.5,-737.5 147.5,-720.5 65.5,-720.5"/>
 <text text-anchor="start" x="67.5" y="-725.9" font-family="Times,serif" font-size="12.00">EServerStopped</text>
@@ -318,9 +318,9 @@
 </g>
 <polygon fill="none" stroke="black" points="64.5,-720 64.5,-739 148.5,-739 148.5,-720 64.5,-720"/>
 </g>
-<!-- 7FFFED3F3CB0&#45;&gt;7FFFED3F3690 -->
+<!-- 7FFFD4291CD0&#45;&gt;7FFFD42916B0 -->
 <g id="edge1" class="edge">
-<title>7FFFED3F3CB0&#45;&gt;7FFFED3F3690</title>
+<title>7FFFD4291CD0&#45;&gt;7FFFD42916B0</title>
 <path fill="none" stroke="black" stroke-width="2" d="M148.6,-729.5C148.6,-729.5 329.94,-729.5 329.94,-729.5"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="329.94,-733 339.94,-729.5 329.94,-726 329.94,-733"/>
 </g>

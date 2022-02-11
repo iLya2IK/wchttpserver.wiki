@@ -4,7 +4,7 @@
 This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
 ## Ancestor
 
-This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
+[TWCHTTP2Frame](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Frame)
 ## Attributes
 * [**FStrm**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2RefFrame-FStrm): [commonutils::TReferencedStream](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TReferencedStream)
 * [**Fpos**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2RefFrame-Fpos): Int64

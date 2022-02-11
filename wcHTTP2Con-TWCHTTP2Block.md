@@ -3,8 +3,8 @@
 
 This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
 ## Successors
-* [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con)
-* [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con)
+* [TWCHTTP2Response](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Response)
+* [TWCHTTP2Request](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Request)
 
 ## Attributes
 * [**Stream**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Block-Stream): [wcHTTP2Con::TWCHTTP2Stream](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Stream)

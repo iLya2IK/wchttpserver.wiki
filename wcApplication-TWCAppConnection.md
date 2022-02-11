@@ -4,7 +4,7 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
+[TWCConnection](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCConnection)
 ## Attributes
 * [**Response**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCAppConnection-Response): [wcApplication::TWCResponse](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCResponse)
 * [**Request**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCAppConnection-Request): [wcApplication::TWCRequest](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCRequest)

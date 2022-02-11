@@ -4,7 +4,7 @@
 ## Overview
 
 ## Classes
-* # HTTP2HTTP1Conv
+* [THeadersTree](https://github.com/iLya2IK/wchttpserver/wiki/HTTP2HTTP1Conv-THeadersTree)
 
 ## Functions
 

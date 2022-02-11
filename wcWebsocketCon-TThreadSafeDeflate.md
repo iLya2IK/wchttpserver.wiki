@@ -4,7 +4,7 @@
 This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon) unit.
 ## Ancestor
 
-This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon) unit.
+[TThreadSafeZlibStream](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TThreadSafeZlibStream)
 ## Methods
 * [**Init**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TThreadSafeDeflate-Init)(windowsize: SmallInt): Integer
 * [**Next**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TThreadSafeDeflate-Next)(aBuffer: Pointer, Sz: PtrInt, NewCount: PtrInt): Integer

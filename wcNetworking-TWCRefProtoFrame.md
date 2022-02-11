@@ -3,15 +3,15 @@
 
 This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
 ## Successors
-* [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
-* [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
-* [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
-* [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
-* [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
-* [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
-* [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
-* [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
-* [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
+* [TWCHTTP2Frame](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Frame)
+* [TWCHTTP2AdvFrame](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2AdvFrame)
+* [TWCHTTP2UpgradeResponseFrame](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2UpgradeResponseFrame)
+* [TWCStringFrame](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCStringFrame)
+* [TWCStringsFrame](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCStringsFrame)
+* [TWCStreamFrame](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCStreamFrame)
+* [TWCRefStreamFrame](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefStreamFrame)
+* [TWCWSUpgradeHandshakeFrame](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWSUpgradeHandshakeFrame)
+* [TWCWSFrameHeaderFrame](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWSFrameHeaderFrame)
 
 ## Methods
 * [**SaveToStream**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefProtoFrame-SaveToStream)(Str: TStream)

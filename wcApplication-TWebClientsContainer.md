@@ -4,7 +4,7 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
+[TNetCustomLockedObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetCustomLockedObject)
 ## Attributes
 * [**CacheSizeLimit**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebClientsContainer-CacheSizeLimit): QWord
 

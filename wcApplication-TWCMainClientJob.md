@@ -4,10 +4,10 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
+[TSortedJob](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TSortedJob)
 ## Successors
-* [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication)
-* [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication)
+* [TWCMainClientWrapperJob](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCMainClientWrapperJob)
+* [TWCSendServerFile](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCSendServerFile)
 
 ## Attributes
 * [**Connection**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCMainClientJob-Connection): [wcApplication::TWCAppConnection](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCAppConnection)

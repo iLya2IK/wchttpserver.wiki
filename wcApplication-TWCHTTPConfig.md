@@ -4,7 +4,7 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
+[TWCConfig](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfig)
 ## Methods
 * **Destroy**
 

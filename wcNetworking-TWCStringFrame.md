@@ -4,7 +4,7 @@
 This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
 ## Ancestor
 
-This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
+[TWCRefProtoFrame](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefProtoFrame)
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCStringFrame-Create)(S: string)
 * [**SaveToStream**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCStringFrame-SaveToStream)(Str: TStream)

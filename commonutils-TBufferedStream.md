@@ -4,6 +4,6 @@
 This class is part of [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils) unit.
 ## Ancestor
 
-This class is part of [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils) unit.
+TCustomMemoryStream
 ## Related links
 * Classes::TCustomMemoryStream

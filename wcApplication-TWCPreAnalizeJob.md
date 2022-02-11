@@ -4,9 +4,9 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
+[TLinearJob](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TLinearJob)
 ## Successors
-* [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication)
+* [TWCPreAnalizeNoSessionNoClientJob](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCPreAnalizeNoSessionNoClientJob)
 
 ## Attributes
 * [**Connection**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCPreAnalizeJob-Connection): [wcApplication::TWCAppConnection](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCAppConnection)

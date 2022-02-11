@@ -4,10 +4,10 @@
 This class is part of [AbstractHTTPServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer) unit.
 ## Ancestor
 
-This class is part of [AbstractHTTPServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer) unit.
+TComponent
 ## Successors
-* [AbstractHTTPServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer)
-* [AbstractHTTPServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer)
+* [TAbsHTTPServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPServer)
+* [TEmbeddedAbsHttpServer](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-TEmbeddedAbsHttpServer)
 
 ## Attributes
 * [**AdminMail**](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsCustomHttpServer-AdminMail): string

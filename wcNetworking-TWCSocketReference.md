@@ -4,7 +4,7 @@
 This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
 ## Ancestor
 
-This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
+[TNetReferencedObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetReferencedObject)
 ## Attributes
 * [**Socket**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCSocketReference-Socket): [fpcweb::TSocketStream](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-TSocketStream)
 * [**States**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCSocketReference-States): TSocketStates

@@ -4,9 +4,9 @@
 This class is part of [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils) unit.
 ## Ancestor
 
-This class is part of [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils) unit.
+[TNetReferencedObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetReferencedObject)
 ## Successors
-* [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils)
+* [TRefMemoryStream](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TRefMemoryStream)
 
 ## Related links
 * [commonutils::TNetReferencedObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetReferencedObject)

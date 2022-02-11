@@ -4,7 +4,7 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
+TObject
 ## Methods
 * [**FindIP**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCIPBlockList-FindIP)(vIP: string): [wcApplication::TWCIPBlocked](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCIPBlocked)
 * [**Unfreeze**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCIPBlockList-Unfreeze)(forSec: Integer)

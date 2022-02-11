@@ -4,10 +4,10 @@
 This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
 ## Ancestor
 
-This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
+[TWCProtocolHelper](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCProtocolHelper)
 ## Successors
-* [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con)
-* [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con)
+* [TWCHTTP2ServerHelper](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2ServerHelper)
+* [TWCHTTP2ClientHelper](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2ClientHelper)
 
 ## Attributes
 * [**Settings**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Helper-Settings): [wcHTTP2Con::TWCHTTP2Settings](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Settings)

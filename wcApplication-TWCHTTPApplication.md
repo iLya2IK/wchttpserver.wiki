@@ -4,7 +4,7 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
+[TCustomAbsHTTPApplication](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-TCustomAbsHTTPApplication)
 ## Attributes
 * [**WCServer**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-WCServer): [wcApplication::TWCHttpServer](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServer)
 * [**AppHelpers**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-AppHelpers): [wcApplication::TWCHTTPAppHelpers](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPAppHelpers)

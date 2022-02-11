@@ -4,9 +4,9 @@
 This class is part of [wcConfig](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig) unit.
 ## Ancestor
 
-This class is part of [wcConfig](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig) unit.
+[TThreadSafeObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadSafeObject)
 ## Successors
-* [wcConfig](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig)
+* [TWCHTTPConfig](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPConfig)
 
 ## Attributes
 * [**Root**](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfig-Root): [wcConfig::TWCConfigRecord](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfigRecord)

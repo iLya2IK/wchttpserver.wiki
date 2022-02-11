@@ -4,7 +4,7 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
+[TEmbeddedAbsHttpServer](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-TEmbeddedAbsHttpServer)
 ## Attributes
 * [**MaxPreClientsThreads**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServer-MaxPreClientsThreads): Integer
 * [**MaxMainClientsThreads**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServer-MaxMainClientsThreads): Integer

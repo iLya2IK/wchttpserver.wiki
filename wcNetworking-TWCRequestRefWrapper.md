@@ -4,10 +4,10 @@
 This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
 ## Ancestor
 
-This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
+[TNetReferencedObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetReferencedObject)
 ## Successors
-* [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
-* [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
+* [TWCHTTP2Stream](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Stream)
+* [TWCWSChunck](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWSChunck)
 
 ## Methods
 * [**CopyToHTTP1Request**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRequestRefWrapper-CopyToHTTP1Request)(aReq: TWCConnectionRequest)

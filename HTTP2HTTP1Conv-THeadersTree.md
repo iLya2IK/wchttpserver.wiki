@@ -4,7 +4,7 @@
 This class is part of [HTTP2HTTP1Conv](https://github.com/iLya2IK/wchttpserver/wiki/HTTP2HTTP1Conv) unit.
 ## Ancestor
 
-This class is part of [HTTP2HTTP1Conv](https://github.com/iLya2IK/wchttpserver/wiki/HTTP2HTTP1Conv) unit.
+TStringToPointerTree
 ## Methods
 * [**DisposeItem**](https://github.com/iLya2IK/wchttpserver/wiki/HTTP2HTTP1Conv-THeadersTree-DisposeItem)(p: PStringMapItem)
 

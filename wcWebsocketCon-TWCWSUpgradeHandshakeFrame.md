@@ -4,7 +4,7 @@
 This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon) unit.
 ## Ancestor
 
-This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon) unit.
+[TWCRefProtoFrame](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefProtoFrame)
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWSUpgradeHandshakeFrame-Create)(aOptions: TWebSocketUpgradeOptions)
 * [**SaveToStream**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWSUpgradeHandshakeFrame-SaveToStream)(Str: TStream)

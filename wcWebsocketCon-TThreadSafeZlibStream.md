@@ -4,10 +4,10 @@
 This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon) unit.
 ## Ancestor
 
-This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon) unit.
+[TNetCustomLockedObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetCustomLockedObject)
 ## Successors
-* [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon)
-* [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon)
+* [TThreadSafeInflate](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TThreadSafeInflate)
+* [TThreadSafeDeflate](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TThreadSafeDeflate)
 
 ## Attributes
 * [**Buffer**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TThreadSafeZlibStream-Buffer): PByte

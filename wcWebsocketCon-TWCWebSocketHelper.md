@@ -4,9 +4,9 @@
 This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon) unit.
 ## Ancestor
 
-This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon) unit.
+[TWCProtocolHelper](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCProtocolHelper)
 ## Successors
-* [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon)
+* [TWCWebSocketServerHelper](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWebSocketServerHelper)
 
 ## Attributes
 * [**Settings**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWebSocketHelper-Settings): [wcWebsocketCon::TWCWebSocketSettings](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWebSocketSettings)

@@ -3,12 +3,12 @@
 
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Successors
-* [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication)
-* [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication)
-* [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication)
-* [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication)
-* [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication)
-* [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication)
+* [TWCHTTPAppInitHelper](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPAppInitHelper)
+* [TWCHTTPAppIdleHelper](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPAppIdleHelper)
+* [TWCHTTPAppDoneHelper](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPAppDoneHelper)
+* [TWCHTTPAppConfigInitHelper](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPAppConfigInitHelper)
+* [TWCHTTPAppConfigLoadedHelper](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPAppConfigLoadedHelper)
+* [TWCHTTPAppConfigRecordHelper](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPAppConfigRecordHelper)
 
 ## Methods
 * [**DoHelp**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPAppHelper-DoHelp)(aData: TObject)

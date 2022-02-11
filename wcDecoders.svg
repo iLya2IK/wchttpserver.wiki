@@ -9,9 +9,9 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 190.5)">
 <title>g</title>
 <polygon fill="white" stroke="transparent" points="-4,4 -4,-190.5 430,-190.5 430,4 -4,4"/>
-<!-- 7FFFF6571F90 -->
+<!-- 7FFFF657F8F0 -->
 <g id="node1" class="node">
-<title>7FFFF6571F90</title>
+<title>7FFFF657F8F0</title>
 <g id="a_node1_0"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders-TWCClientDecoder" xlink:title="wcDecoders::TWCClientDecoder">
 <polygon fill="#eeeeee" stroke="transparent" points="44,-0.5 44,-17.5 144,-17.5 144,-0.5 44,-0.5"/>
 <text text-anchor="start" x="46" y="-5.9" font-family="Times,serif" font-size="12.00">TWCClientDecoder</text>
@@ -19,9 +19,9 @@
 </g>
 <polygon fill="none" stroke="black" points="43,0 43,-19 145,-19 145,0 43,0"/>
 </g>
-<!-- 7FFFF657BE50 -->
+<!-- 7FFFF6554EF0 -->
 <g id="node2" class="node">
-<title>7FFFF657BE50</title>
+<title>7FFFF6554EF0</title>
 <g id="a_node2_1"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetCustomLockedObject" xlink:title="commonutils::TNetCustomLockedObject">
 <polygon fill="#eeeeee" stroke="transparent" points="225,-102.5 225,-119.5 425,-119.5 425,-102.5 225,-102.5"/>
 <text text-anchor="start" x="227" y="-107.9" font-family="Times,serif" font-size="12.00">commonutils::TNetCustomLockedObject</text>
@@ -29,9 +29,9 @@
 </g>
 <polygon fill="none" stroke="black" points="224,-102 224,-121 426,-121 426,-102 224,-102"/>
 </g>
-<!-- 7FFFF657C470 -->
+<!-- 7FFFF6555510 -->
 <g id="node3" class="node">
-<title>7FFFF657C470</title>
+<title>7FFFF6555510</title>
 <g id="a_node3_2"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders-TThreadSafeDecoders" xlink:title="wcDecoders::TThreadSafeDecoders">
 <polygon fill="#eeeeee" stroke="transparent" points="1,-168.5 1,-185.5 187,-185.5 187,-168.5 1,-168.5"/>
 <text text-anchor="start" x="40" y="-173.9" font-family="Times,serif" font-size="12.00">TThreadSafeDecoders</text>
@@ -76,9 +76,9 @@
 </g>
 <polygon fill="none" stroke="black" points="0,-36.5 0,-186.5 188,-186.5 188,-36.5 0,-36.5"/>
 </g>
-<!-- 7FFFF657C470&#45;&gt;7FFFF657BE50 -->
+<!-- 7FFFF6555510&#45;&gt;7FFFF6554EF0 -->
 <g id="edge1" class="edge">
-<title>7FFFF657C470&#45;&gt;7FFFF657BE50</title>
+<title>7FFFF6555510&#45;&gt;7FFFF6554EF0</title>
 <path fill="none" stroke="black" stroke-width="2" d="M188.29,-111.5C188.29,-111.5 213.87,-111.5 213.87,-111.5"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="213.87,-115 223.87,-111.5 213.87,-108 213.87,-115"/>
 </g>

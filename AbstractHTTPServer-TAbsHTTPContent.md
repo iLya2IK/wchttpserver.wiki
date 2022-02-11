@@ -3,8 +3,8 @@
 
 This class is part of [AbstractHTTPServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer) unit.
 ## Successors
-* [AbstractHTTPServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer)
-* [AbstractHTTPServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer)
+* [TAbsHTTPRawStringContent](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPRawStringContent)
+* [TAbsHTTPCombinedContent](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPCombinedContent)
 
 ## Attributes
 * [**RawString**](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPContent-RawString): RawByteString

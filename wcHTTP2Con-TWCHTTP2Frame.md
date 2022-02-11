@@ -4,10 +4,10 @@
 This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
 ## Ancestor
 
-This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
+[TWCRefProtoFrame](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefProtoFrame)
 ## Successors
-* [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con)
-* [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con)
+* [TWCHTTP2DataFrame](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2DataFrame)
+* [TWCHTTP2RefFrame](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2RefFrame)
 
 ## Attributes
 * [**Header**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Frame-Header): [wcHTTP2Con::TWCHTTP2FrameHeader](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2FrameHeader)

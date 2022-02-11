@@ -4,7 +4,7 @@
 This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
 ## Ancestor
 
-This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication) unit.
+[TThreadSafeFastCollection](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadSafeFastCollection)
 ## Attributes
 * [**CacheItem**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebCacheCollection-CacheItem): [wcApplication::TWebCachedItem](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebCachedItem)
 * [**CacheSizeLimit**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebCacheCollection-CacheSizeLimit): QWord

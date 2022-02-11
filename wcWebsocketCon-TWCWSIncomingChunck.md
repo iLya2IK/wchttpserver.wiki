@@ -4,7 +4,7 @@
 This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon) unit.
 ## Ancestor
 
-This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon) unit.
+[TWCWSChunck](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWSChunck)
 ## Attributes
 * [**IsComplete**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWSIncomingChunck-IsComplete): Boolean
 * [**TotalSize**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWSIncomingChunck-TotalSize): Int64

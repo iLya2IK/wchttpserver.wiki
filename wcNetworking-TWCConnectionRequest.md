@@ -4,9 +4,9 @@
 This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
 ## Ancestor
 
-This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
+[TAbsHTTPConnectionRequest](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPConnectionRequest)
 ## Successors
-* [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
+* [TWCRequest](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCRequest)
 
 ## Attributes
 * [**WCContent**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCConnectionRequest-WCContent): [wcNetworking::TWCContent](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCContent)

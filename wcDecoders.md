@@ -4,8 +4,8 @@
 ## Overview
 
 ## Classes
-* # wcDecoders
-* # wcDecoders
+* [TWCClientDecoder](https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders-TWCClientDecoder)
+* [TThreadSafeDecoders](https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders-TThreadSafeDecoders)
 
 ## Functions
 

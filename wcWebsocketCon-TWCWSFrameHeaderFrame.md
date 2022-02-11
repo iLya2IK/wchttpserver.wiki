@@ -4,10 +4,10 @@
 This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon) unit.
 ## Ancestor
 
-This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon) unit.
+[TWCRefProtoFrame](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefProtoFrame)
 ## Successors
-* [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon)
-* [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon)
+* [TWCWSControlFrame](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWSControlFrame)
+* [TWCWSFrameHolder](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWSFrameHolder)
 
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWSFrameHeaderFrame-Create)(aHeader: TWCWSFrameHeader)

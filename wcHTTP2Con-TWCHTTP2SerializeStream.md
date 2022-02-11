@@ -4,7 +4,7 @@
 This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
 ## Ancestor
 
-This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
+TStream
 ## Attributes
 * [**FirstFrameType**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2SerializeStream-FirstFrameType): Byte
 * [**NextFramesType**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2SerializeStream-NextFramesType): Byte

@@ -4,7 +4,7 @@
 ## Overview
 
 ## Classes
-* # wcDeflateDecoder
+* [TWCDeflateClientDecoder](https://github.com/iLya2IK/wchttpserver/wiki/wcDeflateDecoder-TWCDeflateClientDecoder)
 
 ## Functions
 

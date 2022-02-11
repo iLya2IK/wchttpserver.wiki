@@ -106,9 +106,9 @@
 </g>
 <polygon fill="none" stroke="black" points="305.5,-171.5 305.5,-190.5 397.5,-190.5 397.5,-171.5 305.5,-171.5"/>
 </g>
-<!-- 7FFFED3A2050 -->
+<!-- 7FFFD42C7050 -->
 <g id="node6" class="node">
-<title>7FFFED3A2050</title>
+<title>7FFFD42C7050</title>
 <g id="a_node6_11"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPConnection" xlink:title="AbstractHTTPServer::TAbsHTTPConnection">
 <polygon fill="#eeeeee" stroke="transparent" points="246.5,-98 246.5,-115 457.5,-115 457.5,-98 246.5,-98"/>
 <text text-anchor="start" x="296" y="-103.4" font-family="Times,serif" font-size="12.00">TAbsHTTPConnection</text>
@@ -143,9 +143,9 @@
 </g>
 <polygon fill="none" stroke="black" points="245,0 245,-116 458,-116 458,0 245,0"/>
 </g>
-<!-- 7FFFED3A3EF0 -->
+<!-- 7FFFD42C8EF0 -->
 <g id="node10" class="node">
-<title>7FFFED3A3EF0</title>
+<title>7FFFD42C8EF0</title>
 <g id="a_node10_17"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-TSocketStream" xlink:title="fpcweb::TSocketStream">
 <polygon fill="#eeeeee" stroke="transparent" points="582,-23 582,-40 700,-40 700,-23 582,-23"/>
 <text text-anchor="start" x="584" y="-28.4" font-family="Times,serif" font-size="12.00">fpcweb::TSocketStream</text>
@@ -153,15 +153,15 @@
 </g>
 <polygon fill="none" stroke="black" points="581,-22.5 581,-41.5 701,-41.5 701,-22.5 581,-22.5"/>
 </g>
-<!-- 7FFFED3A2050&#45;&gt;7FFFED3A3EF0 -->
+<!-- 7FFFD42C7050&#45;&gt;7FFFD42C8EF0 -->
 <g id="edge3" class="edge">
-<title>7FFFED3A2050:e&#45;&gt;7FFFED3A3EF0</title>
+<title>7FFFD42C7050:e&#45;&gt;7FFFD42C8EF0</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M469.5,-32C469.5,-32 580.92,-32 580.92,-32"/>
 <polygon fill="none" stroke="black" points="469.5,-32 463.5,-36 457.5,-32 463.5,-28 469.5,-32"/>
 </g>
-<!-- 7FFFED3A4510 -->
+<!-- 7FFFD42C9510 -->
 <g id="node11" class="node">
-<title>7FFFED3A4510</title>
+<title>7FFFD42C9510</title>
 <g id="a_node11_18"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsCustomHttpServer" xlink:title="AbstractHTTPServer::TAbsCustomHttpServer">
 <polygon fill="#eeeeee" stroke="transparent" points="495,-387 495,-404 787,-404 787,-387 495,-387"/>
 <text text-anchor="start" x="583.5" y="-392.4" font-family="Times,serif" font-size="12.00">TAbsCustomHttpServer</text>
@@ -251,15 +251,15 @@
 </g>
 <polygon fill="none" stroke="black" points="494,-102.5 494,-405.5 788,-405.5 788,-102.5 494,-102.5"/>
 </g>
-<!-- 7FFFED3A2050&#45;&gt;7FFFED3A4510 -->
+<!-- 7FFFD42C7050&#45;&gt;7FFFD42C9510 -->
 <g id="edge4" class="edge">
-<title>7FFFED3A2050:e&#45;&gt;7FFFED3A4510</title>
+<title>7FFFD42C7050:e&#45;&gt;7FFFD42C9510</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M469.5,-109.25C469.5,-109.25 493.75,-109.25 493.75,-109.25"/>
 <polygon fill="none" stroke="black" points="469.5,-109.25 463.5,-113.25 457.5,-109.25 463.5,-105.25 469.5,-109.25"/>
 </g>
-<!-- 7FFFED3A2670 -->
+<!-- 7FFFD42C7670 -->
 <g id="node7" class="node">
-<title>7FFFED3A2670</title>
+<title>7FFFD42C7670</title>
 <g id="a_node7_35"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPConnectionRequest" xlink:title="AbstractHTTPServer::TAbsHTTPConnectionRequest">
 <polygon fill="#eeeeee" stroke="transparent" points="1.5,-221 1.5,-238 208.5,-238 208.5,-221 1.5,-221"/>
 <text text-anchor="start" x="30.5" y="-226.4" font-family="Times,serif" font-size="12.00">TAbsHTTPConnectionRequest</text>
@@ -294,27 +294,27 @@
 <polyline fill="none" stroke="black" points="208.5,-130 1.5,-130 "/>
 <polygon fill="none" stroke="black" points="0,-123 0,-239 209,-239 209,-123 0,-123"/>
 </g>
-<!-- 7FFFED3A2670&#45;&gt;7FFFF657E1B0 -->
+<!-- 7FFFD42C7670&#45;&gt;7FFFF657E1B0 -->
 <g id="edge7" class="edge">
-<title>7FFFED3A2670:e&#45;&gt;7FFFF657E1B0</title>
+<title>7FFFD42C7670:e&#45;&gt;7FFFF657E1B0</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M200,-167C200,-167 200,-413.17 200,-413.17 200,-413.17 237.29,-413.17 274.86,-413.17"/>
 <polygon fill="none" stroke="black" points="200,-167 196,-161 200,-155 204,-161 200,-167"/>
 </g>
-<!-- 7FFFED3A2670&#45;&gt;7FFFF6581450 -->
+<!-- 7FFFD42C7670&#45;&gt;7FFFF6581450 -->
 <g id="edge5" class="edge">
-<title>7FFFED3A2670&#45;&gt;7FFFF6581450</title>
+<title>7FFFD42C7670&#45;&gt;7FFFF6581450</title>
 <path fill="none" stroke="black" stroke-width="2" d="M209.25,-181C209.25,-181 295.3,-181 295.3,-181"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="295.3,-184.5 305.3,-181 295.3,-177.5 295.3,-184.5"/>
 </g>
-<!-- 7FFFED3A2670&#45;&gt;7FFFED3A2050 -->
+<!-- 7FFFD42C7670&#45;&gt;7FFFD42C7050 -->
 <g id="edge6" class="edge">
-<title>7FFFED3A2670:e&#45;&gt;7FFFED3A2050</title>
+<title>7FFFD42C7670:e&#45;&gt;7FFFD42C7050</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M205,-195C205,-195 205,-107 205,-107 205,-107 222.11,-107 244.65,-107"/>
 <polygon fill="none" stroke="black" points="205,-195 209,-201 205,-207 201,-201 205,-195"/>
 </g>
-<!-- 7FFFED3A2C90 -->
+<!-- 7FFFD42C7C90 -->
 <g id="node8" class="node">
-<title>7FFFED3A2C90</title>
+<title>7FFFD42C7C90</title>
 <g id="a_node8_41"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-TResponse" xlink:title="fpcweb::TResponse">
 <polygon fill="#eeeeee" stroke="transparent" points="302.5,-135 302.5,-152 400.5,-152 400.5,-135 302.5,-135"/>
 <text text-anchor="start" x="304.5" y="-140.4" font-family="Times,serif" font-size="12.00">fpcweb::TResponse</text>
@@ -322,9 +322,9 @@
 </g>
 <polygon fill="none" stroke="black" points="301.5,-134.5 301.5,-153.5 401.5,-153.5 401.5,-134.5 301.5,-134.5"/>
 </g>
-<!-- 7FFFED3A32B0 -->
+<!-- 7FFFD42C82B0 -->
 <g id="node9" class="node">
-<title>7FFFED3A32B0</title>
+<title>7FFFD42C82B0</title>
 <g id="a_node9_42"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPConnectionResponse" xlink:title="AbstractHTTPServer::TAbsHTTPConnectionResponse">
 <polygon fill="#eeeeee" stroke="transparent" points="9.5,-80 9.5,-97 199.5,-97 199.5,-80 9.5,-80"/>
 <text text-anchor="start" x="26" y="-85.4" font-family="Times,serif" font-size="12.00">TAbsHTTPConnectionResponse</text>
@@ -338,21 +338,21 @@
 </g>
 <polygon fill="none" stroke="black" points="8.5,-56 8.5,-98 200.5,-98 200.5,-56 8.5,-56"/>
 </g>
-<!-- 7FFFED3A32B0&#45;&gt;7FFFED3A2050 -->
+<!-- 7FFFD42C82B0&#45;&gt;7FFFD42C7050 -->
 <g id="edge9" class="edge">
-<title>7FFFED3A32B0:e&#45;&gt;7FFFED3A2050</title>
+<title>7FFFD42C82B0:e&#45;&gt;7FFFD42C7050</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M211.5,-70C211.5,-70 244.69,-70 244.69,-70"/>
 <polygon fill="none" stroke="black" points="211.5,-70 205.5,-74 199.5,-70 205.5,-66 211.5,-70"/>
 </g>
-<!-- 7FFFED3A32B0&#45;&gt;7FFFED3A2C90 -->
+<!-- 7FFFD42C82B0&#45;&gt;7FFFD42C7C90 -->
 <g id="edge8" class="edge">
-<title>7FFFED3A32B0&#45;&gt;7FFFED3A2C90</title>
+<title>7FFFD42C82B0&#45;&gt;7FFFD42C7C90</title>
 <path fill="none" stroke="black" stroke-width="2" d="M200.72,-84C216.06,-84 227,-84 227,-84 227,-84 227,-144 227,-144 227,-144 291.22,-144 291.22,-144"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="291.22,-147.5 301.22,-144 291.22,-140.5 291.22,-147.5"/>
 </g>
-<!-- 7FFFED3A4B30 -->
+<!-- 7FFFD42C9B30 -->
 <g id="node12" class="node">
-<title>7FFFED3A4B30</title>
+<title>7FFFD42C9B30</title>
 <g id="a_node12_44"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-TInetServer" xlink:title="fpcweb::TInetServer">
 <polygon fill="#eeeeee" stroke="transparent" points="300.5,-570 300.5,-587 402.5,-587 402.5,-570 300.5,-570"/>
 <text text-anchor="start" x="303" y="-575.4" font-family="Times,serif" font-size="12.00">fpcweb::TInetServer</text>
@@ -360,9 +360,9 @@
 </g>
 <polygon fill="none" stroke="black" points="299.5,-569.5 299.5,-588.5 403.5,-588.5 403.5,-569.5 299.5,-569.5"/>
 </g>
-<!-- 7FFFED3A5150 -->
+<!-- 7FFFD42CA150 -->
 <g id="node13" class="node">
-<title>7FFFED3A5150</title>
+<title>7FFFD42CA150</title>
 <g id="a_node13_45"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsInetServer" xlink:title="AbstractHTTPServer::TAbsInetServer">
 <polygon fill="#eeeeee" stroke="transparent" points="64.5,-570 64.5,-587 144.5,-587 144.5,-570 64.5,-570"/>
 <text text-anchor="start" x="67" y="-575.4" font-family="Times,serif" font-size="12.00">TAbsInetServer</text>
@@ -370,15 +370,15 @@
 </g>
 <polygon fill="none" stroke="black" points="63.5,-569.5 63.5,-588.5 145.5,-588.5 145.5,-569.5 63.5,-569.5"/>
 </g>
-<!-- 7FFFED3A5150&#45;&gt;7FFFED3A4B30 -->
+<!-- 7FFFD42CA150&#45;&gt;7FFFD42C9B30 -->
 <g id="edge12" class="edge">
-<title>7FFFED3A5150&#45;&gt;7FFFED3A4B30</title>
+<title>7FFFD42CA150&#45;&gt;7FFFD42C9B30</title>
 <path fill="none" stroke="black" stroke-width="2" d="M145.56,-579C145.56,-579 289.15,-579 289.15,-579"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="289.15,-582.5 299.15,-579 289.15,-575.5 289.15,-582.5"/>
 </g>
-<!-- 7FFFED3A63B0 -->
+<!-- 7FFFD42CB3B0 -->
 <g id="node14" class="node">
-<title>7FFFED3A63B0</title>
+<title>7FFFD42CB3B0</title>
 <g id="a_node14_46"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPServer" xlink:title="AbstractHTTPServer::TAbsHTTPServer">
 <polygon fill="#eeeeee" stroke="transparent" points="298.5,-368 298.5,-385 404.5,-385 404.5,-368 298.5,-368"/>
 <text text-anchor="start" x="307.5" y="-373.4" font-family="Times,serif" font-size="12.00">TAbsHTTPServer</text>
@@ -432,15 +432,15 @@
 </g>
 <polygon fill="none" stroke="black" points="297.5,-208 297.5,-386 405.5,-386 405.5,-208 297.5,-208"/>
 </g>
-<!-- 7FFFED3A63B0&#45;&gt;7FFFED3A4510 -->
+<!-- 7FFFD42CB3B0&#45;&gt;7FFFD42C9510 -->
 <g id="edge11" class="edge">
-<title>7FFFED3A63B0&#45;&gt;7FFFED3A4510</title>
+<title>7FFFD42CB3B0&#45;&gt;7FFFD42C9510</title>
 <path fill="none" stroke="black" stroke-width="2" d="M405.61,-297C405.61,-297 483.96,-297 483.96,-297"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="483.96,-300.5 493.96,-297 483.96,-293.5 483.96,-300.5"/>
 </g>
-<!-- 7FFFED3A69D0 -->
+<!-- 7FFFD42CB9D0 -->
 <g id="node15" class="node">
-<title>7FFFED3A69D0</title>
+<title>7FFFD42CB9D0</title>
 <g id="a_node15_56"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-EHTTP" xlink:title="fpcweb::EHTTP">
 <polygon fill="#eeeeee" stroke="transparent" points="309.5,-607 309.5,-624 393.5,-624 393.5,-607 309.5,-607"/>
 <text text-anchor="start" x="312" y="-612.4" font-family="Times,serif" font-size="12.00">fpcweb::EHTTP</text>
@@ -448,9 +448,9 @@
 </g>
 <polygon fill="none" stroke="black" points="308.5,-606.5 308.5,-625.5 394.5,-625.5 394.5,-606.5 308.5,-606.5"/>
 </g>
-<!-- 7FFFED3A6FF0 -->
+<!-- 7FFFD42CBFF0 -->
 <g id="node16" class="node">
-<title>7FFFED3A6FF0</title>
+<title>7FFFD42CBFF0</title>
 <g id="a_node16_57"><a xlink:href="https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-EHTTPServer" xlink:title="AbstractHTTPServer::EHTTPServer">
 <polygon fill="#eeeeee" stroke="transparent" points="67.5,-607 67.5,-624 141.5,-624 141.5,-607 67.5,-607"/>
 <text text-anchor="start" x="69.5" y="-612.4" font-family="Times,serif" font-size="12.00">EHTTPServer</text>
@@ -458,9 +458,9 @@
 </g>
 <polygon fill="none" stroke="black" points="66.5,-606.5 66.5,-625.5 142.5,-625.5 142.5,-606.5 66.5,-606.5"/>
 </g>
-<!-- 7FFFED3A6FF0&#45;&gt;7FFFED3A69D0 -->
+<!-- 7FFFD42CBFF0&#45;&gt;7FFFD42CB9D0 -->
 <g id="edge1" class="edge">
-<title>7FFFED3A6FF0&#45;&gt;7FFFED3A69D0</title>
+<title>7FFFD42CBFF0&#45;&gt;7FFFD42CB9D0</title>
 <path fill="none" stroke="black" stroke-width="2" d="M142.55,-616C142.55,-616 298.42,-616 298.42,-616"/>
 <polygon fill="none" stroke="black" stroke-width="2" points="298.42,-619.5 308.42,-616 298.42,-612.5 298.42,-619.5"/>
 </g>

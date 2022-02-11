@@ -4,9 +4,9 @@
 This class is part of [AbstractHTTPServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer) unit.
 ## Ancestor
 
-This class is part of [AbstractHTTPServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer) unit.
+[TRequest](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-TRequest)
 ## Successors
-* [AbstractHTTPServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer)
+* [TWCConnectionRequest](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCConnectionRequest)
 
 ## Attributes
 * [**Connection**](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPConnectionRequest-Connection): [AbstractHTTPServer::TAbsHTTPConnection](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPConnection)

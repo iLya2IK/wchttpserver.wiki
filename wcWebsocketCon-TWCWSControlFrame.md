@@ -4,7 +4,7 @@
 This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon) unit.
 ## Ancestor
 
-This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon) unit.
+[TWCWSFrameHeaderFrame](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWSFrameHeaderFrame)
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWSControlFrame-Create)(aHeader: TWCWSFrameHeader, aBuffer: Pointer, aBufferSize: Cardinal, aOwnBuffer: Boolean)
 * **Destroy**

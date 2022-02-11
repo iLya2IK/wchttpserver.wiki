@@ -3,8 +3,8 @@
 
 This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con) unit.
 ## Successors
-* [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con)
-* [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con)
+* [TWCHTTP2BufResponseHeaderPusher](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2BufResponseHeaderPusher)
+* [TWCHTTP2StrmResponseHeaderPusher](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2StrmResponseHeaderPusher)
 
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2ResponseHeaderPusher-Create)(aHPackEncoder: TThreadSafeHPackEncoder)

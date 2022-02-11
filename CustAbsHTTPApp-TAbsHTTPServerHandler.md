@@ -4,9 +4,9 @@
 This class is part of [CustAbsHTTPApp](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp) unit.
 ## Ancestor
 
-This class is part of [CustAbsHTTPApp](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp) unit.
+[TWebHandler](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-TWebHandler)
 ## Successors
-* [CustAbsHTTPApp](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp)
+* [TWCHttpServerHandler](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServerHandler)
 
 ## Attributes
 * [**Address**](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-TAbsHTTPServerHandler-Address): string

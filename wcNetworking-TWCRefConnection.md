@@ -4,11 +4,11 @@
 This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
 ## Ancestor
 
-This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking) unit.
+[TNetReferencedObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetReferencedObject)
 ## Successors
-* [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
-* [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
-* [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
+* [TWCHTTP2Connection](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Connection)
+* [TWCHTTP11Connection](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCHTTP11Connection)
+* [TWCWebSocketConnection](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWebSocketConnection)
 
 ## Attributes
 * [**Socket**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection-Socket): Cardinal
