@@ -8,8 +8,8 @@ This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wi
 ## Attributes
 * [**WCServer**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-WCServer): [wcApplication::TWCHttpServer](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServer)
 * [**AppHelpers**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-AppHelpers): [wcApplication::TWCHTTPAppHelpers](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPAppHelpers)
-* [**GarbageCollector**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-GarbageCollector): TNetReferenceList
-* [**SocketsCollector**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-SocketsCollector): TNetReferenceList
+* [**GarbageCollector**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-GarbageCollector): [commonutils::TNetReferenceList](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetReferenceList)
+* [**SocketsCollector**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-SocketsCollector): [commonutils::TNetReferenceList](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetReferenceList)
 * [**NetDebugMode**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-NetDebugMode): Boolean
 * [**ServerAnalizeJobClass**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-ServerAnalizeJobClass): TWCPreAnalizeJobClass
 * [**SitePath**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-SitePath): string
@@ -53,6 +53,7 @@ This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wi
 ## Related links
 * [AbstractHTTPServer::TAbsHTTPConnectionResponse](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPConnectionResponse)
 * Classes::TComponent
+* [commonutils::TNetReferenceList](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetReferenceList)
 * [commonutils::TRefMemoryStream](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TRefMemoryStream)
 * [CustAbsHTTPApp::TCustomAbsHTTPApplication](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp-TCustomAbsHTTPApplication)
 * [fpcweb::TWebHandler](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-TWebHandler)

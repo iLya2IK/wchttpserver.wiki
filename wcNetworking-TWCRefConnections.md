@@ -7,7 +7,7 @@ This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wik
 [TThreadSafeFastSeq](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadSafeFastSeq)
 ## Attributes
 * [**Protocol**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnections-Protocol): [wcNetworking::TWCProtocolHelper](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCProtocolHelper)
-* [**GarbageCollector**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnections-GarbageCollector): TNetReferenceList
+* [**GarbageCollector**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnections-GarbageCollector): [commonutils::TNetReferenceList](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetReferenceList)
 
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnections-Create)(aGarbageCollector: TNetReferenceList)
@@ -21,6 +21,7 @@ This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wik
 * [**CloseAll**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnections-CloseAll)
 
 ## Related links
+* [commonutils::TNetReferenceList](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetReferenceList)
 * [commonutils::TThreadSafeFastSeq](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadSafeFastSeq)
 * [wcNetworking::TWCProtocolHelper](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCProtocolHelper)
 * [wcNetworking::TWCRefConnection](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection)

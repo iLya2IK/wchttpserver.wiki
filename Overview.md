@@ -18,5 +18,5 @@
 * [wchttpserver_rpc](https://github.com/iLya2IK/wchttpserver/wiki/wchttpserver_rpc)
 * [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
 * [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon)
-* [WebsocketConsts](https://github.com/iLya2IK/wchttpserver/wiki/WebsocketConsts)
+* WebsocketConsts
 

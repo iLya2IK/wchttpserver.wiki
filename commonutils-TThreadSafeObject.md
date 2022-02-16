@@ -2,6 +2,9 @@
 ## Overview
 
 This class is part of [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils) unit.
+## Ancestor
+
+[TNetCustomLockedObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetCustomLockedObject)
 ## Successors
 * [TThreadInteger](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadInteger)
 * [TThreadUtf8String](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadUtf8String)
@@ -12,6 +15,7 @@ This class is part of [commonutils](https://github.com/iLya2IK/wchttpserver/wiki
 * [TThreadSafeConnectionState](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TThreadSafeConnectionState)
 
 ## Related links
+* [commonutils::TNetCustomLockedObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TNetCustomLockedObject)
 * [commonutils::TThreadInteger](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadInteger)
 * [commonutils::TThreadUtf8String](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadUtf8String)
 * [commonutils::TThreadWideString](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadWideString)

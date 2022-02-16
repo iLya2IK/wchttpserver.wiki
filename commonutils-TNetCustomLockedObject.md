@@ -3,6 +3,7 @@
 
 This class is part of [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils) unit.
 ## Successors
+* [TThreadSafeObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadSafeObject)
 * [TWebCachedItem](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebCachedItem)
 * [TWebThreadSafeCacheStates](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebThreadSafeCacheStates)
 * [TWebClientsContainer](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebClientsContainer)
@@ -14,6 +15,7 @@ This class is part of [commonutils](https://github.com/iLya2IK/wchttpserver/wiki
 * [TThreadSafeZlibStream](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TThreadSafeZlibStream)
 
 ## Related links
+* [commonutils::TThreadSafeObject](https://github.com/iLya2IK/wchttpserver/wiki/commonutils-TThreadSafeObject)
 * [wcApplication::TWebCachedItem](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebCachedItem)
 * [wcApplication::TWebClientsContainer](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebClientsContainer)
 * [wcApplication::TWebThreadSafeCacheStates](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebThreadSafeCacheStates)
