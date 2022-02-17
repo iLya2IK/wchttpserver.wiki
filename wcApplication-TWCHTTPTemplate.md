@@ -16,3 +16,5 @@ This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wi
 * [**GetCharset**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPTemplate-GetCharset)(lV: string)
 * [**GetStatus**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPTemplate-GetStatus)(R: TWCHTTPTemplateRecord)
 
+## Related links
+* [wcApplication::TWCHTTPTemplateRecord](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPTemplateRecord)

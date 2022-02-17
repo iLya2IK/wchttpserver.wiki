@@ -7,6 +7,7 @@
 * [TWCConfigRecords](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfigRecords)
 * [TWCConfigRecord](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfigRecord)
 * [TWCConfig](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfig)
+* [TWCConfigRec](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig-TWCConfigRec)
 
 ## Functions
 

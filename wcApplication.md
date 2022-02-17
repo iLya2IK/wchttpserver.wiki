@@ -35,6 +35,8 @@
 * [TWCHttpRefSendDataJob](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpRefSendDataJob)
 * [TWCSendServerFile](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCSendServerFile)
 * [EPipeException](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-EPipeException)
+* [TWCHTTPTemplateRecord](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPTemplateRecord)
+* [TWebHashState](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebHashState)
 
 ## Functions
 
