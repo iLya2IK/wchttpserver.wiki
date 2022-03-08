@@ -6,6 +6,7 @@
 ## Classes
 * [TCustomWebApplication](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-TCustomWebApplication)
 * [TInetServer](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-TInetServer)
+* [TInetSocket](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-TInetSocket)
 * [ESocketError](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-ESocketError)
 * [EHTTP](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-EHTTP)
 * [TRequest](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb-TRequest)

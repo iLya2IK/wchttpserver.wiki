@@ -6,8 +6,8 @@ This class is part of [CustAbsHTTPApp](https://github.com/iLya2IK/wchttpserver/w
 
 [TAbsCustomHttpServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsCustomHttpServer)
 ## Successors
-* [TWCHttpServer](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServer)
+* [TWCCustomHttpServer](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCCustomHttpServer)
 
 ## Related links
 * [AbstractHTTPServer::TAbsCustomHttpServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsCustomHttpServer)
-* [wcApplication::TWCHttpServer](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServer)
+* [wcNetworking::TWCCustomHttpServer](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCCustomHttpServer)

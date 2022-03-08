@@ -12,7 +12,7 @@
 ## Functions
 
 ## Dependences
-* Classes
 * [fpcweb](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb)
+* Classes
 * [AbstractHTTPServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer)
 

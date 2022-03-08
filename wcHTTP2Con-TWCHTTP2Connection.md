@@ -12,7 +12,7 @@ This class is part of [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/
 * [**ConnSettings**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Connection-ConnSettings): Cardinal
 
 ## Methods
-* [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Connection-Create)(aOwner: TWCRefConnections, aSocket: TWCSocketReference, aOpenningMode: THTTP2OpenMode, aSocketConsume: TRefSocketConsume, aSendData: TRefSendData)
+* [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Connection-Create)(aOwner: TWCRefConnections, aSocket: TWCSocketReference, aOpenningMode: THTTP2OpenMode, aReadData: TRefReadSendData, aSendData: TRefReadSendData)
 * [**ConsumeNextFrame**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Connection-ConsumeNextFrame)(Mem: TBufferedStream)
 * **Destroy**
 * [**PushFrameFront**](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con-TWCHTTP2Connection-PushFrameFront)(aFrameType: Byte, aStream: TWCHTTP2Stream, aFrameFlags: Byte, aData: Pointer, aDataSize: Cardinal, aOwnPayload: Boolean)

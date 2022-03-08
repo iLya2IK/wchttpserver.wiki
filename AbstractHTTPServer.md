@@ -11,6 +11,7 @@
 * [TAbsHTTPConnectionRequest](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPConnectionRequest)
 * [TAbsHTTPConnectionResponse](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPConnectionResponse)
 * [TAbsHTTPConnection](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPConnection)
+* [TAbsSocketStream](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsSocketStream)
 * [TAbsInetServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsInetServer)
 * [TAbsCustomHttpServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsCustomHttpServer)
 * [TAbsHTTPServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer-TAbsHTTPServer)
@@ -19,6 +20,6 @@
 ## Functions
 
 ## Dependences
-* Classes
 * [fpcweb](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb)
+* Classes
 

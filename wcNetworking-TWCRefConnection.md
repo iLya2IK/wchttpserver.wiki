@@ -18,10 +18,11 @@ This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wik
 * [**ConnectionState**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection-ConnectionState): TWCConnectionState
 
 ## Methods
-* [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection-Create)(aOwner: TWCRefConnections, aSocket: TWCSocketReference, aSocketConsume: TRefSocketConsume, aSendData: TRefSendData)
+* [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection-Create)(aOwner: TWCRefConnections, aSocket: TWCSocketReference, aReadData: TRefReadSendData, aSendData: TRefReadSendData)
 * [**ConsumeNextFrame**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection-ConsumeNextFrame)(Mem: TBufferedStream)
 * [**ReleaseRead**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection-ReleaseRead)(ConsumeResult: TWCConsumeResult)
 * [**SendFrames**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection-SendFrames)
+* [**HasFramesToSend**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection-HasFramesToSend): Boolean
 * **Destroy**
 * [**PushFrameFront**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection-PushFrameFront)(fr: TWCRefProtoFrame)
 * [**TryToIdleStep**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection-TryToIdleStep)(TS: QWord): Boolean

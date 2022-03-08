@@ -6,7 +6,7 @@ This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wik
 
 [TWCRefConnection](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCRefConnection)
 ## Methods
-* [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCHTTP11Connection-Create)(aOwner: TWCRefConnections, aSocket: TWCSocketReference, aSocketConsume: TRefSocketConsume, aSendData: TRefSendData)
+* [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCHTTP11Connection-Create)(aOwner: TWCRefConnections, aSocket: TWCSocketReference, aReadData: TRefReadSendData, aSendData: TRefReadSendData)
 * [**ConsumeNextFrame**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCHTTP11Connection-ConsumeNextFrame)(Mem: TBufferedStream)
 
 ## Related links

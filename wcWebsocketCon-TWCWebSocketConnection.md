@@ -12,7 +12,7 @@ This class is part of [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/w
 * [**WebSocketSettings**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWebSocketConnection-WebSocketSettings): [wcWebsocketCon::TWCWebSocketSettings](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWebSocketSettings)
 
 ## Methods
-* [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWebSocketConnection-Create)(aOwner: TWCRefConnections, aOpenMode: TWebSocketUpgradeOptions, aSocket: TWCSocketReference, aSocketConsume: TRefSocketConsume, aSendData: TRefSendData)
+* [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWebSocketConnection-Create)(aOwner: TWCRefConnections, aOpenMode: TWebSocketUpgradeOptions, aSocket: TWCSocketReference, aReadData: TRefReadSendData, aSendData: TRefReadSendData)
 * **Destroy**
 * [**ConsumeNextFrame**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWebSocketConnection-ConsumeNextFrame)(Mem: TBufferedStream)
 * [**Close**](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon-TWCWebSocketConnection-Close)(aError: Word, aReason: UTF8String)

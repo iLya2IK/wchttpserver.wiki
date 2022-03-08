@@ -15,7 +15,7 @@ This class is part of [wcNetworking](https://github.com/iLya2IK/wchttpserver/wik
 
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCConnection-Create)(AServer: TAbsCustomHttpServer, ASocket: TSocketStream)
-* [**CreateRefered**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCConnection-CreateRefered)(AServer: TAbsCustomHttpServer, ASocketRef: TWCSocketReference)
+* [**CreateRefered**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCConnection-CreateRefered)(AServer: TAbsCustomHttpServer, ASockRef: TWCSocketReference, AConRef: TWCRefConnection)
 * **Destroy**
 * [**IncSocketReference**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCConnection-IncSocketReference)
 * [**DecSocketReference**](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking-TWCConnection-DecSocketReference)

@@ -24,6 +24,7 @@ This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wi
 * [**WebFilesIgnore**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-WebFilesIgnore): string
 * [**WebFilesExcludeIgnore**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-WebFilesExcludeIgnore): string
 * [**MimeTemplates**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-MimeTemplates): [wcApplication::TWCHTTPMimeTemplates](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPMimeTemplates)
+* [**MaxIOThreads**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-MaxIOThreads): Byte
 * [**MaxPrepareThreads**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-MaxPrepareThreads): Byte
 * [**MaxMainThreads**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-MaxMainThreads): Byte
 * [**ThreadPoolJobToJobWait**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-ThreadPoolJobToJobWait): TJobToJobWait
@@ -35,6 +36,7 @@ This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wi
 * [**Config**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-Config): [wcApplication::TWCHTTPConfig](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPConfig)
 * [**ConfigFileName**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-ConfigFileName): string
 * [**NeedShutdown**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-NeedShutdown): Boolean
+* [**TimeStampLog**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-TimeStampLog): [wcApplication::TWCTimeStampLog](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCTimeStampLog)
 
 ## Methods
 * [**Create**](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication-Create)(AOwner: TComponent)
@@ -63,4 +65,5 @@ This class is part of [wcApplication](https://github.com/iLya2IK/wchttpserver/wi
 * [wcApplication::TWCHTTPMimeTemplates](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPMimeTemplates)
 * [wcApplication::TWCHttpServer](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServer)
 * [wcApplication::TWCHttpServerHandler](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHttpServerHandler)
+* [wcApplication::TWCTimeStampLog](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCTimeStampLog)
 * [wcDecoders::TThreadSafeDecoders](https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders-TThreadSafeDecoders)

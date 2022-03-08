@@ -25,6 +25,7 @@
 * [TWCHTTPAppConfigRecordHelper](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPAppConfigRecordHelper)
 * [TWCHTTPAppHelpers](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPAppHelpers)
 * [TWCTimeStampObj](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCTimeStampObj)
+* [TWCTimeStampLog](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCTimeStampLog)
 * [TWCHTTPApplication](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWCHTTPApplication)
 * [TWebCachedItem](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebCachedItem)
 * [TWebCacheCollection](https://github.com/iLya2IK/wchttpserver/wiki/wcApplication-TWebCacheCollection)
@@ -41,14 +42,15 @@
 ## Functions
 
 ## Dependences
-* Classes
 * [commonutils](https://github.com/iLya2IK/wchttpserver/wiki/commonutils)
 * [fpcweb](https://github.com/iLya2IK/wchttpserver/wiki/fpcweb)
-* [AbstractHTTPServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer)
-* [CustAbsHTTPApp](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp)
+* Classes
 * [wcNetworking](https://github.com/iLya2IK/wchttpserver/wiki/wcNetworking)
+* [AbstractHTTPServer](https://github.com/iLya2IK/wchttpserver/wiki/AbstractHTTPServer)
 * [wcHTTP2Con](https://github.com/iLya2IK/wchttpserver/wiki/wcHTTP2Con)
-* [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon)
+* [CustAbsHTTPApp](https://github.com/iLya2IK/wchttpserver/wiki/CustAbsHTTPApp)
 * [wcConfig](https://github.com/iLya2IK/wchttpserver/wiki/wcConfig)
 * [wcDecoders](https://github.com/iLya2IK/wchttpserver/wiki/wcDecoders)
+* [wcWebsocketCon](https://github.com/iLya2IK/wchttpserver/wiki/wcWebsocketCon)
+* WebsocketConsts
 
